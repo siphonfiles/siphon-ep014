@@ -1,0 +1,164 @@
+{
+ "a3_server_room": [
+  764,
+  153,
+  115,
+  "flicker"
+ ],
+ "a5_vault_door_open": [
+  1660,
+  386,
+  70,
+  "slow"
+ ],
+ "a6_coins_on_counter": [
+  1001,
+  712,
+  112,
+  "flicker"
+ ],
+ "a7b_wire_transfer_room": [
+  1098,
+  367,
+  82,
+  "slow"
+ ],
+ "a8_hand_phone_buy": [
+  50,
+  875,
+  70,
+  "slow"
+ ],
+ "a9_money_conveyor": [
+  1108,
+  133,
+  70,
+  "slow"
+ ],
+ "b1_courtroom_empty": [
+  1222,
+  244,
+  70,
+  "slow"
+ ],
+ "b6_ai_lab_servers": [
+  1898,
+  407,
+  82,
+  "slow"
+ ],
+ "b8_penthouse_view": [
+  1276,
+  392,
+  183,
+  "flicker"
+ ],
+ "b9_signed_loan_paper": [
+  1765,
+  59,
+  90,
+  "flicker"
+ ],
+ "d10_door_closing": [
+  891,
+  242,
+  70,
+  "slow"
+ ],
+ "d12_paper_mess_office": [
+  1235,
+  283,
+  70,
+  "slow"
+ ],
+ "d14_prison_corridor": [
+  851,
+  76,
+  142,
+  "flicker"
+ ],
+ "d1_red_charts_wall": [
+  227,
+  787,
+  110,
+  "flicker"
+ ],
+ "d6_ledger_gap": [
+  404,
+  133,
+  220,
+  "flicker"
+ ],
+ "e10_scale_dollars_coin": [
+  1536,
+  787,
+  70,
+  "slow"
+ ],
+ "e11_calendar_bottom": [
+  147,
+  430,
+  125,
+  "flicker"
+ ],
+ "e3_lawyer_boxes": [
+  923,
+  88,
+  209,
+  "flicker"
+ ],
+ "e4_sale_contract": [
+  492,
+  646,
+  70,
+  "slow"
+ ],
+ "e5_seized_crates": [
+  357,
+  104,
+  70,
+  "slow"
+ ],
+ "e7_money_returning": [
+  252,
+  526,
+  108,
+  "flicker"
+ ],
+ "f1_letter_prison": [
+  105,
+  89,
+  79,
+  "slow"
+ ],
+ "f3_appeals_court": [
+  1432,
+  203,
+  70,
+  "slow"
+ ],
+ "t1_office_night_screens": [
+  428,
+  371,
+  70,
+  "slow"
+ ],
+ "t4_hole_in_floor": [
+  318,
+  262,
+  70,
+  "slow"
+ ],
+ "t5_cheque_envelopes_table": [
+  1456,
+  157,
+  138,
+  "flicker"
+ ],
+ "t6_two_doors_corridor": [
+  108,
+  704,
+  78,
+  "slow"
+ ]
+}

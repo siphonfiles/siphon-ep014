@@ -147,7 +147,7 @@ def build(tl):
     # ---------------- 1 · THE BACK DOOR ----------------
     C("c1", 1, "THE BACK DOOR")
     L("a1", PH(0, kicker="SAM BANKMAN-FRIED · 2021", line="FTX. And Alameda Research.", source="[S4]"),
-        IL("a1_bahamas_compound", "in", kicker="FTX · THE BAHAMAS"))
+        IL("a1_bahamas_compound", "in", kicker="BASED IN THE BAHAMAS"))
     L("a2", IL("a2_two_buildings", "in", statement="Kept apart. In public."), ST("A customer like any other.", v=6))
     L("a3", IL("a3_server_room", "in", kicker="GARY WANG · CO-FOUNDER · TESTIMONY", source="[S5]"),
         IL("a4_code_negative", "in"), ST("A special setting. 2019.", S.AMBER, v=7))
