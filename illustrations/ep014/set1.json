@@ -1,0 +1,295 @@
+{
+ "style": " Photorealistic cinematic film still from a prestige financial-crime documentary, crypto boom era 2021-2022, Bahamas and Hong Kong, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-green monitor glow against warm amber lamps, deep charcoal shadows with a teal accent, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions, no readable screens. No hands near any face. No recognisable real people.",
+ "images": [
+  {
+   "id": "t1_office_night_screens",
+   "prompt": "An open-plan trading office at night, rows of desks with dark monitors, beanbags and snack boxes on the floor, one monitor glowing at the far end, nobody visible.",
+   "seed": 1401
+  },
+  {
+   "id": "t1b_phone_message_dark",
+   "prompt": "Close-up of a smartphone lying face up on a glass desk at night, the screen glowing with an unreadable blurred message, city lights reflected in the glass.",
+   "seed": 1402
+  },
+  {
+   "id": "t2_queue_of_notifications",
+   "prompt": "A row of many smartphones on a long table, each screen glowing red with blurred unreadable alerts, dark room, shallow depth of field.",
+   "seed": 1403
+  },
+  {
+   "id": "t3_closed_door_glass",
+   "prompt": "A heavy glass office door locked with a chain and padlock, empty lobby behind it, night, cold light.",
+   "seed": 1404
+  },
+  {
+   "id": "t3b_empty_app_screen",
+   "prompt": "Over-the-shoulder view of a person from behind holding a phone, the screen showing a blurred grey frozen app, a dim bedroom at night, face not visible.",
+   "seed": 1405
+  },
+  {
+   "id": "t4_hole_in_floor",
+   "prompt": "A dramatic dark hole in the polished marble floor of an empty luxury lobby, a single spotlight above it, dust in the air.",
+   "seed": 1406
+  },
+  {
+   "id": "t5_cheque_envelopes_table",
+   "prompt": "A kitchen table with a laptop showing a blurred bank transfer page and a cup of coffee, morning light, nobody visible.",
+   "seed": 1407
+  },
+  {
+   "id": "t6_two_doors_corridor",
+   "prompt": "A long dark corridor ending in two identical doors, one slightly open with warm light behind it, the other dark.",
+   "seed": 1408
+  },
+  {
+   "id": "a1_bahamas_compound",
+   "prompt": "Aerial view at dusk of a modern low-rise office compound among palm trees on a tropical island, turquoise water beyond, a few lit windows.",
+   "seed": 1409
+  },
+  {
+   "id": "a2_two_buildings",
+   "prompt": "Two glass office buildings side by side at night, connected by a narrow lit skybridge, palm trees below.",
+   "seed": 1410
+  },
+  {
+   "id": "a3_server_room",
+   "prompt": "A narrow server room aisle with blinking blue and green lights, cables overhead, cold haze, nobody visible.",
+   "seed": 1411
+  },
+  {
+   "id": "a4_code_negative",
+   "prompt": "Extreme close-up of a programmer's monitor with blurred lines of code and one highlighted line glowing red, keyboard in the foreground, unreadable.",
+   "seed": 1412
+  },
+  {
+   "id": "a5_vault_door_open",
+   "prompt": "A massive steel vault door standing wide open in a dark basement, light spilling out from inside, no one present.",
+   "seed": 1413
+  },
+  {
+   "id": "a6_coins_on_counter",
+   "prompt": "Hundreds of shiny generic gold coins without markings spilling across a dark glass counter, lit from above.",
+   "seed": 1414
+  },
+  {
+   "id": "a7_bank_building_night",
+   "prompt": "A plain mid-size American bank branch at night, closed, one lamp inside, empty parking lot.",
+   "seed": 1415
+  },
+  {
+   "id": "a7b_wire_transfer_room",
+   "prompt": "A dim back office with a single desk, a laptop and a stack of unlabelled folders, a desk lamp, rain on the window.",
+   "seed": 1416
+  },
+  {
+   "id": "a8_hand_phone_buy",
+   "prompt": "A hand holding a smartphone at a caf\u00e9 table, the screen a blurred green chart, a latte beside it, daylight, face out of frame.",
+   "seed": 1417
+  },
+  {
+   "id": "a9_money_conveyor",
+   "prompt": "Bundles of banknotes moving along a conveyor belt into a dark opening in a wall, industrial setting, dramatic light.",
+   "seed": 1418
+  },
+  {
+   "id": "a10_queue_people_back",
+   "prompt": "A crowd of people seen from behind standing in a long queue outside a closed glass building at night, faces not visible.",
+   "seed": 1419
+  },
+  {
+   "id": "b1_courtroom_empty",
+   "prompt": "An empty federal courtroom in New York, wooden benches, the witness stand lit by a window, dust in the light.",
+   "seed": 1420
+  },
+  {
+   "id": "b2_handshake_papers",
+   "prompt": "A conference table with two pens and a thick signed contract between two empty chairs, Hong Kong skyline behind the window at night.",
+   "seed": 1421
+  },
+  {
+   "id": "b3_witness_chair",
+   "prompt": "A single empty wooden witness chair with a microphone, soft light, dark background.",
+   "seed": 1422
+  },
+  {
+   "id": "b4_venture_board",
+   "prompt": "A wall in a modern office covered with blank index cards and pins connected by string, a lamp, nobody visible.",
+   "seed": 1423
+  },
+  {
+   "id": "b6_ai_lab_servers",
+   "prompt": "A clean modern AI research lab with glowing racks of computers and a whiteboard covered in blurred diagrams, nobody visible.",
+   "seed": 1424
+  },
+  {
+   "id": "b7_trading_app_phone",
+   "prompt": "A smartphone on a marble table showing a blurred stock trading app with green lines, a city at dusk through the window.",
+   "seed": 1425
+  },
+  {
+   "id": "b8_penthouse_view",
+   "prompt": "A luxury penthouse living room at sunset overlooking a tropical marina, floor-to-ceiling windows, empty white sofas.",
+   "seed": 1426
+  },
+  {
+   "id": "b9_signed_loan_paper",
+   "prompt": "A single sheet of paper on a dark desk with a signature line and a fountain pen, a stack of banknotes beside it, lamp light.",
+   "seed": 1427
+  },
+  {
+   "id": "b10_keys_on_tray",
+   "prompt": "A silver tray with several sets of luxury car and apartment keys, dark marble background, soft light.",
+   "seed": 1428
+  },
+  {
+   "id": "b11_marina_yachts",
+   "prompt": "A marina in the Bahamas at golden hour, white yachts, palm trees, luxury condo towers behind.",
+   "seed": 1429
+  },
+  {
+   "id": "b12_capitol_night",
+   "prompt": "The United States Capitol dome at night seen from a distance, light fog, no people.",
+   "seed": 1430
+  },
+  {
+   "id": "b13_stadium_empty",
+   "prompt": "An empty modern basketball arena at night, the court lit, seats dark, no signage visible.",
+   "seed": 1431
+  },
+  {
+   "id": "d1_red_charts_wall",
+   "prompt": "A wall of trading monitors all showing falling red lines, an empty chair in front, dark office.",
+   "seed": 1432
+  },
+  {
+   "id": "d2_lender_letters",
+   "prompt": "A pile of opened envelopes and printed letters on a desk, a red pen, a phone ringing with a blurred screen, lamp light.",
+   "seed": 1433
+  },
+  {
+   "id": "d3_whiteboard_night",
+   "prompt": "An office whiteboard at night covered in erased marks and arrows, a single marker on the ledge, cold light.",
+   "seed": 1434
+  },
+  {
+   "id": "d5_seven_folders",
+   "prompt": "Seven identical grey folders laid out in a row on a long table, a desk lamp, one folder slightly open with blank pages.",
+   "seed": 1435
+  },
+  {
+   "id": "d6_ledger_gap",
+   "prompt": "An old leather ledger open on a desk with one page torn out, a fountain pen, warm lamp, dark background.",
+   "seed": 1436
+  },
+  {
+   "id": "d6b_locked_account_box",
+   "prompt": "A small steel safety deposit box open and completely empty on a table, a single key beside it.",
+   "seed": 1437
+  },
+  {
+   "id": "d8_newsroom_night",
+   "prompt": "A small newsroom at night, two monitors glowing with blurred unreadable articles, coffee cups, nobody visible.",
+   "seed": 1438
+  },
+  {
+   "id": "d9_coins_dropping",
+   "prompt": "Generic tokens without markings falling into darkness like rain, motion blur, dramatic light from above.",
+   "seed": 1439
+  },
+  {
+   "id": "d10_door_closing",
+   "prompt": "A heavy steel door slowly closing, a thin line of light disappearing, dark hallway.",
+   "seed": 1440
+  },
+  {
+   "id": "d11_courthouse_steps",
+   "prompt": "The steps of a grey stone courthouse at dawn, columns, empty, wet pavement.",
+   "seed": 1441
+  },
+  {
+   "id": "d12_paper_mess_office",
+   "prompt": "A chaotic office after hours, papers scattered across desks, chairs pushed back, monitors off, morning light.",
+   "seed": 1442
+  },
+  {
+   "id": "d12b_airport_tarmac_night",
+   "prompt": "A small private plane on a dark airport tarmac at night, steps lowered, lights reflecting on wet ground, no people visible.",
+   "seed": 1443
+  },
+  {
+   "id": "d14_prison_corridor",
+   "prompt": "A long empty prison corridor with barred doors, cold fluorescent light, no people.",
+   "seed": 1444
+  },
+  {
+   "id": "e2_auction_items",
+   "prompt": "An empty storage warehouse with labelled-out crates, a few pieces of furniture under white sheets, light through a high window.",
+   "seed": 1445
+  },
+  {
+   "id": "e3_lawyer_boxes",
+   "prompt": "Rows of cardboard document boxes stacked to the ceiling in a law office archive, a rolling ladder, warm light.",
+   "seed": 1446
+  },
+  {
+   "id": "e4_sale_contract",
+   "prompt": "A heavy fountain pen resting on a thick contract with a red ribbon, dark wood desk, sunlight across it.",
+   "seed": 1447
+  },
+  {
+   "id": "e5_seized_crates",
+   "prompt": "A secure government evidence room with sealed metal cases on shelves, cold light, no people.",
+   "seed": 1448
+  },
+  {
+   "id": "e7_money_returning",
+   "prompt": "Banknotes flying out of a dark opening into bright light, motion blur, hopeful feel.",
+   "seed": 1449
+  },
+  {
+   "id": "e8_bank_transfer_arrive",
+   "prompt": "Over-the-shoulder view of a person from behind looking at a laptop showing a blurred green deposit confirmation, a dim apartment, face not visible.",
+   "seed": 1450
+  },
+  {
+   "id": "e10_scale_dollars_coin",
+   "prompt": "An old brass balance scale on a desk, a small stack of banknotes on one side and a single plain gold coin on the other, dark background.",
+   "seed": 1451
+  },
+  {
+   "id": "e11_calendar_bottom",
+   "prompt": "A wall calendar page in a dim office, one square circled in red ink, nothing readable, lamp light.",
+   "seed": 1452
+  },
+  {
+   "id": "e14_coin_rising_light",
+   "prompt": "A single plain gold coin without markings standing on its edge on a dark table, lit from below by a warm glow.",
+   "seed": 1453
+  },
+  {
+   "id": "f1_letter_prison",
+   "prompt": "A handwritten letter on a metal prison table, blurred unreadable writing, a plastic pen, cold light.",
+   "seed": 1454
+  },
+  {
+   "id": "f3_appeals_court",
+   "prompt": "A wide view of a grand empty appeals courtroom with a high bench, wood panels and marble, soft daylight.",
+   "seed": 1455
+  },
+  {
+   "id": "f5_supreme_court",
+   "prompt": "The front of a neoclassical supreme court building in Washington at dusk, columns lit, no people, light snow.",
+   "seed": 1456
+  },
+  {
+   "id": "f7_open_road",
+   "prompt": "An open road at dawn leaving a city, empty, a single car's tail lights far away.",
+   "seed": 1457
+  },
+  {
+   "id": "f10_empty_desk_final",
+   "prompt": "An empty desk in a dark office with a single glowing monitor showing an unreadable blank page, a cold coffee cup, the chair turned away.",
+   "seed": 1458
+  }
+ ]
+}
