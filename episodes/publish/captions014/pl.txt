@@ -1,0 +1,155 @@
+8 listopada 2022 roku szef jednej z największych giełd kryptowalut na świecie wysłał pracownikom krótką wiadomość.
+W ciągu ostatnich 72 godzin, napisał, klienci wypłacili około 6 miliardów dolarów.
+Reszta nigdy nie dostała szansy.
+Wypłaty stanęły.
+Trzy dni później FTX zbankrutowała.
+Klientom jej głównej giełdy brakowało około 8,7 miliarda dolarów.
+Oto dziwna część.
+Dziś większość tych klientów odzyskała ponad 100%.
+A mimo to wielu powie, że straciło większość tego, co miało.
+Gdzie więc naprawdę podziało się 8 miliardów?
+I skąd wzięły się pieniądze, które wróciły?
+FTX kierował Sam Bankman-Fried.
+Był też właścicielem firmy tradingowej Alameda Research.
+Publicznie mówił, że obie firmy są rozdzielone.
+Alameda miała być klientem jak każdy inny.
+W kodzie nie była.
+Jego współzałożyciel, Gary Wang, zeznał później, że w 2019 roku
+Bankman-Fried poprosił o specjalne ustawienie.
+Nazywało się „allow negative”.
+Oznaczało, że Alameda mogła wypłacać nawet przy saldzie poniżej zera.
+Inni duzi traderzy mieli linie kredytowe rzędu milionów.
+Linię Alamedy, zeznał Wang, krok po kroku podniesiono do około 65 miliardów dolarów.
+A pieniądze za tą linią kredytową należały do klientów FTX.
+Pieniądze klientów często nawet nie trafiały do FTX.
+Przez lata wpłaty szły na konta bankowe kontrolowane przez Alamedę.
+Jedno z tych kont należało do firmy o nazwie North Dimension.
+Do końca 2021 roku przyjęło co najmniej 1 miliard dolarów wpłat klientów.
+Wyobraź to sobie prosto.
+Wysyłasz 1000 dolarów, żeby kupić bitcoina.
+Ekran pokazuje pieniądze i monetę.
+Ale same pieniądze są już gdzie indziej.
+Pracują dla firmy tradingowej, której nigdy nie wybrałeś.
+Dopóki tylko kilku klientów naraz prosi o swoje pieniądze,
+nikt nie widzi dziury.
+Co więc Alameda z nimi zrobiła?
+Na procesie najbliżsi współpracownicy Bankmana-Frieda wszystko wyłożyli.
+W 2021 roku chciał usunąć konkurencyjną giełdę Binance z grona akcjonariuszy.
+Cena wyniosła około 2,1 miliarda dolarów.
+Caroline Ellison, która kierowała Alamedą,
+zeznała, że pomogły w tym pieniądze pożyczone z FTX.
+Potem przyszły zakłady na start-upy.
+W styczniu 2022 roku ogłosił fundusz o wartości 2 miliardów dolarów, FTX Ventures.
+Według Ellison te pieniądze również pochodziły z Alamedy.
+Niektóre z tych zakładów były śmiałe.
+Jeden to 500 milionów dolarów w młodą firmę sztucznej inteligencji o nazwie Anthropic.
+Inny to udziały w aplikacji inwestycyjnej Robinhood.
+546 milionów dolarów, pożyczonych od Alamedy.
+Do tego dochodziły pieniądze, które szły prosto do ludzi na szczycie.
+Według dokumentów upadłościowych
+Alameda pożyczyła Bankmanowi-Friedowi osobiście 1 miliard dolarów.
+Kolejne 2,3 miliarda trafiły do kontrolowanej przez niego firmy.
+543 miliony do jego szefa inżynierii, Nishada Singha.
+Na Bahamach, gdzie FTX miała siedzibę,
+grupa wydała ponad 240 milionów dolarów na nieruchomości.
+Sam jeden penthouse kosztował 30 milionów.
+A ponad 100 milionów poszło na amerykańskie darowizny polityczne,
+przepuszczone przez tak zwane pożyczki.
+Śledczy nie znaleźli śladu, by kiedykolwiek je spłacono.
+Potem umowy reklamowe, a nawet stadion.
+Nishad Singh zeznał, że we wszystko to szły pieniądze klientów.
+Potem, wiosną 2022 roku, rynek kryptowalut się załamał.
+Wierzyciele, którzy dali Alamedzie miliardy, chcieli je z powrotem.
+Wszyscy naraz.
+Kryptopożyczkodawcy tacy jak Genesis wzywali do spłaty.
+Ellison zeznała, że jedynym sposobem ich spłaty były pieniądze klientów FTX.
+I że Bankman-Fried kazał jej to zrobić.
+Do czerwca, jak powiedziała, Alameda była winna klientom FTX około 9,9 miliarda dolarów.
+Gdy jeden z wierzycieli poprosił o bilans,
+przygotowała siedem różnych wersji.
+Ta wysłana sprawiała, że dziurę było znacznie trudniej zobaczyć.
+Według śledczych masy upadłościowej
+w sierpniu 2022 roku kierownictwo wiedziało, że brakuje ponad 8 miliardów dolarów klientów.
+W dokumentach Alamedy
+część dziury leżała na koncie przypisanym „koreańskiemu przyjacielowi”.
+Śledczy nazwali je fikcyjnym.
+Pokazywało 8,9 miliarda dolarów.
+Ciągnęli to dalej. Przez kolejne trzy miesiące.
+2 listopada serwis informacyjny opublikował bilans Alamedy.
+Miliardy z niego tkwiły we własnym tokenie FTX.
+Cztery dni później Binance ogłosił, że sprzeda wszystkie swoje tokeny.
+Klienci rzucili się do wyjścia.
+8 listopada Binance zgodził się kupić FTX.
+Następnego dnia się wycofał.
+6 miliardów dolarów wypłynęło w trzy dni.
+Potem drzwi się zamknęły.
+11 listopada FTX ogłosiła upadłość.
+Bankman-Fried zrezygnował.
+Do sprzątania wezwano Johna Raya,
+który kiedyś robił to samo w Enronie.
+Powiedział, że nigdy nie widział tak całkowitej porażki kontroli w firmie.
+W grudniu Bankman-Fried został aresztowany na Bahamach
+i przewieziony samolotem do Nowego Jorku, by stanąć przed sądem.
+Rok później ława przysięgłych w Nowym Jorku uznała Bankmana-Frieda winnym wszystkich siedmiu zarzutów.
+Sędzia skazał go na 25 lat.
+I nakazał przepadek 11 miliardów dolarów.
+Teraz drugie pytanie.
+Skoro 8 miliardów dolarów zniknęło, jak klienci odzyskali ponad 100%?
+Bo większość nie została spalona.
+Wydano ją na rzeczy.
+A wiele z tych rzeczy dało się sprzedać.
+Zespół Raya ścigał każdy udział, każdy token, każdą nieruchomość
+i każdego, komu zapłacono pieniędzmi klientów.
+Najsłynniejsze były akcje Anthropic.
+Kupione za 500 milionów dolarów.
+Sprzedane przez masę upadłościową w 2024 roku za około 1,3 miliarda dolarów.
+Gdyby je zatrzymano, dziś byłyby warte wielokrotnie więcej.
+Ale upadłość spłaca długi.
+Nie trzyma zakładów.
+Akcje Robinhood zajął Departament Sprawiedliwości.
+W 2024 roku masa upadłościowa podała, że spodziewa się mieć do rozdania od 14,5 do 16,3 miliarda dolarów.
+Więcej, niż była winna.
+Większość pochodziła ze sprzedaży tego, co kupiły Alameda i FTX Ventures,
+oraz z pozwów.
+Wypłaty ruszyły w lutym 2025 roku.
+Potem przyszła duża runda w maju i trzy kolejne.
+Do końca 2026 roku pięć rund wypłaciło prawie 11 miliardów dolarów.
+Na papierze klienci głównej giełdy są teraz na poziomie 105%.
+Mniejsze konta: 120%.
+Ale jest haczyk.
+Klientom nie oddano kryptowalut.
+Zapłacono im w dolarach.
+A sąd wycenił każdą monetę po cenie z dnia upadłości FTX.
+To było blisko dna rynku.
+Jednego bitcoina policzono jako 16 871 dolarów.
+Klient, który miał jednego bitcoina, dostał więc około 17 700 dolarów.
+Albo około 20 000 dolarów przy małym koncie.
+Gdy robimy ten film, bitcoin jest wart około 50 000 dolarów.
+Ponad dwa razy więcej.
+Na papierze ponad 100%.
+Dla kogoś, kto trzymał bitcoina, to mniej niż połowa.
+Bankman-Fried zawsze twierdził, że pieniędzy przez cały czas było dość.
+Że FTX brakowało gotówki, ale nie była bankrutem.
+Wypłaty, mówią jego prawnicy, to dowodzą.
+Sądy się z tym nie zgadzają.
+Sąd apelacyjny orzekł, że klienci zostali oszukani w chwili, gdy zabrano ich pieniądze bez ich zgody.
+To, że wróciły później, niczego nie zmienia.
+W czerwcu 2026 roku utrzymał wyrok.
+Teraz poprosił Sąd Najwyższy o rozpatrzenie sprawy.
+Poprosił też o ułaskawienie przez prezydenta.
+Biały Dom oświadczył, że nie ma takich planów.
+Sędziowie mają omówić sprawę za zamkniętymi drzwiami 8 stycznia 2027 roku.
+Pozostali w większości poszli dalej.
+Gary Wang i Nishad Singh współpracowali i uniknęli więzienia.
+Ryan Salame, który kierował biznesem FTX na Bahamach i nie współpracował,
+dostał 7,5 roku.
+Caroline Ellison odsiedziała około 14 miesięcy i wyszła na wolność w styczniu 2026 roku.
+A wypłaty się nie skończyły.
+Trust zapowiada kolejne.
+Gdzie więc podziało się 8 miliardów dolarów?
+W firmie tradingowej, w wykupie, w funduszu, w akcjach,
+w penthousie i w stosie pożyczek dla ludzi na szczycie.
+Wiele z tego odnaleziono i sprzedano.
+Ale klientom wróciło mniej, niż stracili.
+To jest Siphon Files.
+Każde twierdzenie w tym filmie ma źródło w opisie.

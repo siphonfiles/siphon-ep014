@@ -1,0 +1,65 @@
+{
+ "style": " Photorealistic cinematic film still from a prestige financial-crime documentary, crypto boom era 2021-2022, Bahamas and Hong Kong, shot on 35mm film with a 40mm lens, low-key moody lighting, cold blue-green monitor glow against warm amber lamps, deep charcoal shadows with a teal accent, shallow depth of field, clearly separated foreground, midground and background, subtle film grain, muted realistic colours. Not a cartoon, not 3D, not an illustration. No text, no letters, no numbers, no logos, no watermarks, no captions, no readable screens. No hands near any face. No recognisable real people.",
+ "images": [
+  {
+   "id": "a7_bank_building_night",
+   "prompt": "A plain modern American bank branch building at night seen from across an empty parking lot, blank stone facade with no sign and no lettering at all, one lamp lit inside, wet asphalt.",
+   "seed": 2401
+  },
+  {
+   "id": "b1_courtroom_empty",
+   "prompt": "A completely empty federal courtroom in New York, wooden benches, the judge's bench and witness stand empty, daylight through tall windows, dust in the light, no people at all, screens switched off.",
+   "seed": 2402
+  },
+  {
+   "id": "d12_paper_mess_office",
+   "prompt": "An empty chaotic office in the early morning, papers scattered across desks and floor, office chairs pushed back, monitors switched off, no people at all.",
+   "seed": 2403
+  },
+  {
+   "id": "d1_red_charts_wall",
+   "prompt": "A wall of trading monitors all showing falling red line charts, an empty office chair in front of the desk, dark office, no people.",
+   "seed": 2404
+  },
+  {
+   "id": "d3_whiteboard_night",
+   "prompt": "An office whiteboard at night wiped almost clean, faint grey smudges and erased arrows, a single marker on the ledge, cold light, no writing, no letters, no numbers.",
+   "seed": 2405
+  },
+  {
+   "id": "d8_newsroom_night",
+   "prompt": "An empty small newsroom at night, two monitors glowing with soft blurred grey layouts, no faces, no photos, coffee cups, nobody visible.",
+   "seed": 2406
+  },
+  {
+   "id": "d9_coins_dropping",
+   "prompt": "Plain gold coins without any markings falling through darkness like rain, motion blur, dramatic light from above, no people.",
+   "seed": 2407
+  },
+  {
+   "id": "d6b_locked_account_box",
+   "prompt": "A small plain steel safety deposit box standing open and completely empty on a dark wooden table, a single key beside it, lamp light, no writing anywhere.",
+   "seed": 2408
+  },
+  {
+   "id": "d5_seven_folders",
+   "prompt": "Exactly seven identical plain grey folders laid out in a single straight row on a long empty table, a desk lamp, no screens, no writing.",
+   "seed": 2409
+  },
+  {
+   "id": "e11_calendar_bottom",
+   "prompt": "A dim office wall with a blank paper wall calendar with no numbers and no writing, a single red ink circle on one empty square, lamp light, no people.",
+   "seed": 2410
+  },
+  {
+   "id": "e7_money_returning",
+   "prompt": "Banknotes without faces floating out of a dark opening in a wall into bright warm light, motion blur, no people, no hands.",
+   "seed": 2411
+  },
+  {
+   "id": "f3_appeals_court",
+   "prompt": "A wide view of a grand empty appeals courtroom with a high wooden bench, wood panels and marble, soft daylight, no people, no screens.",
+   "seed": 2412
+  }
+ ]
+}

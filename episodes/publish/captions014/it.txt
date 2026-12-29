@@ -1,0 +1,155 @@
+L'8 novembre 2022, il capo di uno dei più grandi exchange di criptovalute al mondo mandò al suo staff un breve messaggio.
+Nelle ultime 72 ore, scrisse, i clienti avevano ritirato circa 6 miliardi di dollari.
+Gli altri non ne ebbero mai la possibilità.
+I prelievi si fermarono.
+Tre giorni dopo, FTX era in bancarotta.
+Ai clienti del suo exchange principale mancavano circa 8,7 miliardi di dollari.
+Ecco la parte strana.
+Oggi, la maggior parte di quei clienti ha riavuto più del 100%.
+Eppure molti vi diranno di aver perso quasi tutto ciò che avevano.
+Allora dove sono finiti davvero gli 8 miliardi?
+E da dove sono arrivati i soldi tornati indietro?
+FTX era guidato da Sam Bankman-Fried.
+Era anche proprietario di una società di trading chiamata Alameda Research.
+In pubblico, diceva che le due erano separate.
+Alameda era un cliente come tutti gli altri.
+Nel codice, non lo era.
+Il suo cofondatore, Gary Wang, ha poi testimoniato che nel 2019
+Bankman-Fried chiese un'impostazione speciale.
+Si chiamava “allow negative”.
+Significava che Alameda poteva continuare a prelevare anche con il saldo sotto zero.
+Altri grandi trader avevano linee di credito di qualche milione.
+Quella di Alameda, ha testimoniato Wang, fu alzata passo dopo passo fino a circa 65 miliardi di dollari.
+E i soldi dietro quella linea di credito erano dei clienti di FTX.
+Spesso i soldi dei clienti non arrivavano nemmeno a FTX.
+Per anni, i depositi furono inviati su conti bancari controllati da Alameda.
+Uno di quei conti era di una società chiamata North Dimension.
+Entro la fine del 2021, aveva ricevuto almeno 1 miliardo di dollari di depositi dei clienti.
+Immaginatelo in modo semplice.
+Mandate 1.000 dollari per comprare bitcoin.
+Lo schermo mostra i soldi e la moneta.
+Ma i soldi sono già altrove.
+Lavorano per una società di trading che non avete mai scelto.
+Finché solo pochi clienti chiedono i soldi nello stesso momento,
+nessuno vede il buco.
+Quindi cosa ne ha fatto Alameda?
+Al processo, le persone più vicine a Bankman-Fried lo hanno spiegato.
+Nel 2021, voleva far uscire l'exchange rivale Binance dai suoi azionisti.
+Il prezzo fu di circa 2,1 miliardi di dollari.
+Caroline Ellison, che guidava Alameda,
+ha testimoniato che soldi presi in prestito da FTX aiutarono a pagare.
+Poi arrivarono le scommesse sulle start-up.
+Nel gennaio 2022, annunciò un fondo da 2 miliardi di dollari, FTX Ventures.
+Secondo Ellison, anche quei soldi venivano da Alameda.
+Alcune di quelle scommesse erano audaci.
+Una fu di 500 milioni di dollari in una giovane società di intelligenza artificiale chiamata Anthropic.
+Un'altra fu una quota nell'app di trading Robinhood.
+546 milioni di dollari, presi in prestito da Alameda.
+Poi c'erano i soldi andati direttamente ai vertici.
+Secondo gli atti del fallimento,
+Alameda prestò a Bankman-Fried 1 miliardo di dollari a titolo personale.
+Altri 2,3 miliardi andarono a una società da lui controllata.
+543 milioni al suo capo dell'ingegneria, Nishad Singh.
+Alle Bahamas, dove FTX aveva sede,
+il gruppo spese oltre 240 milioni di dollari in immobili.
+Un solo attico costò 30 milioni.
+E oltre 100 milioni finirono in donazioni politiche negli Stati Uniti,
+fatte passare per cosiddetti prestiti.
+Gli investigatori non hanno trovato segni che siano mai stati restituiti.
+Poi contratti di sponsorizzazione e perfino uno stadio.
+Nishad Singh ha testimoniato che in tutto questo finirono soldi dei clienti.
+Poi, nella primavera del 2022, il mercato crypto crollò.
+I creditori che avevano dato miliardi ad Alameda li rivolevano.
+Tutti insieme.
+Prestatori crypto come Genesis richiamavano i loro prestiti.
+Ellison ha testimoniato che l'unico modo per pagarli erano i soldi dei clienti di FTX.
+E che fu Bankman-Fried a dirle di farlo.
+A giugno, ha detto, Alameda doveva ai clienti di FTX circa 9,9 miliardi di dollari.
+Quando un creditore chiese un bilancio,
+lei ne preparò sette versioni diverse.
+Quella inviata rendeva il buco molto più difficile da vedere.
+Secondo gli investigatori della procedura fallimentare,
+ad agosto 2022 i dirigenti sapevano che mancavano oltre 8 miliardi di dollari dei clienti.
+Nei registri di Alameda,
+parte del buco stava in un conto attribuito a un “amico coreano”.
+Gli investigatori lo hanno definito fittizio.
+Mostrava 8,9 miliardi di dollari.
+Andarono avanti. Per altri tre mesi.
+Il 2 novembre, un sito di notizie pubblicò il bilancio di Alameda.
+Miliardi erano nel token stesso di FTX.
+Quattro giorni dopo, Binance disse che avrebbe venduto tutti i suoi token.
+I clienti corsero verso l'uscita.
+L'8 novembre, Binance accettò di comprare FTX.
+Il giorno dopo, si tirò indietro.
+6 miliardi di dollari uscirono in tre giorni.
+Poi la porta si chiuse.
+L'11 novembre, FTX dichiarò bancarotta.
+Bankman-Fried si dimise.
+L'uomo chiamato a fare pulizia fu John Ray,
+che aveva fatto lo stesso lavoro alla Enron.
+Disse di non aver mai visto un fallimento così totale dei controlli aziendali.
+A dicembre, Bankman-Fried fu arrestato alle Bahamas
+e portato in aereo a New York per rispondere delle accuse.
+Un anno dopo, una giuria di New York condannò Bankman-Fried per tutti e sette i capi d'accusa.
+Il giudice gli diede 25 anni.
+E ordinò la confisca di 11 miliardi di dollari.
+Ora, la seconda domanda.
+Se 8 miliardi di dollari erano spariti, come hanno fatto i clienti a riavere più del 100%?
+Perché la maggior parte non era stata bruciata.
+Era stata spesa in cose.
+E molte di quelle cose si potevano vendere.
+La squadra di Ray ha inseguito ogni quota, ogni token, ogni immobile
+e chiunque fosse stato pagato con i soldi dei clienti.
+Le azioni Anthropic erano le più famose.
+Comprate per 500 milioni di dollari.
+Vendute dalla procedura nel 2024 per circa 1,3 miliardi di dollari.
+Se le avesse tenute, oggi varrebbero molte volte di più.
+Ma un fallimento paga debiti.
+Non tiene scommesse.
+Le azioni Robinhood furono sequestrate dal Dipartimento di Giustizia.
+Nel 2024, la procedura disse di aspettarsi tra 14,5 e 16,3 miliardi di dollari da distribuire.
+Più di quanto dovesse.
+La maggior parte veniva dalla vendita di ciò che Alameda e FTX Ventures avevano comprato
+e dalle cause legali.
+I pagamenti iniziarono nel febbraio 2025.
+Poi arrivò il grande round di maggio e altri tre dopo.
+A fine 2026, cinque round hanno pagato quasi 11 miliardi di dollari.
+Sulla carta, i clienti dell'exchange principale sono ora al 105%.
+I conti più piccoli, al 120%.
+Ma c'è un problema.
+I clienti non sono stati rimborsati in crypto.
+Sono stati pagati in dollari.
+E il tribunale ha valutato ogni moneta al prezzo del giorno del fallimento di FTX.
+Era vicino al minimo del mercato.
+Un bitcoin è stato contato 16.871 dollari.
+Quindi un cliente con un bitcoin ha riavuto circa 17.700 dollari.
+O circa 20.000 dollari, su un conto piccolo.
+Mentre facciamo questo video, un bitcoin vale intorno ai 50.000 dollari.
+Più del doppio.
+Sulla carta, oltre il 100%.
+Per chi aveva bitcoin, è meno della metà.
+Bankman-Fried ha sempre sostenuto che i soldi c'erano fin dall'inizio.
+Che a FTX mancava liquidità, ma non era fallita.
+I rimborsi, dicono i suoi avvocati, lo dimostrano.
+I tribunali non sono d'accordo.
+La corte d'appello ha detto che i clienti sono stati truffati nel momento in cui i loro soldi sono stati presi senza consenso.
+Che siano tornati dopo non cambia le cose.
+Nel giugno 2026, ha confermato la condanna.
+Ora ha chiesto alla Corte Suprema di esaminare il suo caso.
+Ha chiesto anche la grazia presidenziale.
+La Casa Bianca ha detto che non ci sono piani in tal senso.
+I giudici ne discuteranno a porte chiuse l'8 gennaio 2027.
+Gli altri, per lo più, sono andati avanti.
+Gary Wang e Nishad Singh hanno collaborato e hanno evitato il carcere.
+Ryan Salame, che guidava le attività di FTX alle Bahamas e non ha collaborato,
+ha avuto 7,5 anni.
+Caroline Ellison ha scontato circa 14 mesi ed è tornata libera nel gennaio 2026.
+E i pagamenti non sono finiti.
+Il trust dice che ne arriveranno altri.
+Allora, dove sono finiti gli 8 miliardi di dollari?
+In una società di trading, un riacquisto, un fondo, delle azioni,
+un attico e una pila di prestiti ai vertici.
+Molto è stato ritrovato e venduto.
+Ma per i clienti, è tornato più piccolo di quanto avevano perso.
+Questo è Siphon Files.
+Ogni affermazione di questo video ha la sua fonte nella descrizione.

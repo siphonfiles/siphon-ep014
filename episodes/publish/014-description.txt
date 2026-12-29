@@ -1,0 +1,41 @@
+In November 2022, FTX customers were short about $8.7 billion. Where did that money actually go? According to trial testimony and the bankruptcy estate's own investigators, customer money moved through Alameda Research into a buyout of Binance, a $2 billion venture fund, a stake in Anthropic, Robinhood shares, Bahamas property, political donations and billions in loans to the people at the top. Then the estate sold what it could. As of December 2026, about $10.9 billion has been paid back in five rounds, over 100% of claims on paper, but in dollars at November 2022 prices. Sam Bankman-Fried's last appeal goes to the U.S. Supreme Court's private conference on 8 January 2027.
+
+Chapters
+0:00 Six billion dollars in 72 hours
+0:40 The back door
+1:51 Where it went
+2:40 Loans to the people at the top
+3:17 The hole
+4:10 Eight days in November
+5:02 The return
+6:15 Paid in dollars, not in crypto
+6:49 The last door
+7:49 Status as of December 2026
+
+Sources
+[S1] U.S. Department of Justice, "Samuel Bankman-Fried Sentenced to 25 Years for His Orchestration of Multiple Fraudulent Schemes" (28 Mar 2024): justice.gov/opa/pr/samuel-bankman-fried-sentenced-25-years-his-orchestration-multiple-fraudulent-schemes
+[S2] In re FTX Trading Ltd., No. 22-11068 (Bankr. D. Del.), first-day declaration of John J. Ray III (17 Nov 2022): related-party loans from Alameda; reported by CoinDesk: coindesk.com/business/2022/11/17/ftx-affiliate-alameda-loaned-41b-to-related-parties-including-1b-to-sam-bankman-fried
+[S3] Second Interim Report of John J. Ray III, "The Commingling and Misuse of Customer Deposits at FTX.com" (26 Jun 2023), D.I. 1704-1: storage.courtlistener.com/recap/gov.uscourts.deb.188450/gov.uscourts.deb.188450.1704.1.pdf
+[S4] SEC v. Bankman-Fried, complaint (13 Dec 2022): sec.gov/file/sec-complaint-2475
+[S5] Trial testimony of Gary Wang, 5–6 Oct 2023 (reported by Fortune): fortune.com/2023/10/05/crypto-ftx-cofounder-gary-wang-testifies-against-sam-bankman-fried/
+[S6] Trial testimony of Caroline Ellison, 10–11 Oct 2023 (reported by NPR): npr.org/2023/10/11/1205045583/sam-bankman-fried-trial-caroline-ellison-ftx-alameda-research
+[S7] Trial testimony of Nishad Singh, Oct 2023 (reported by TechCrunch)
+[S8] Reuters, "Crypto exchange FTX saw $6 billion in withdrawals in 72 hours" (8 Nov 2022)
+[S9] CoinDesk, Alameda Research balance sheet (2 Nov 2022); Binance's announcement on its FTT holdings (6 Nov 2022)
+[S10] FTX Debtors, amended Chapter 11 plan and press release (7 May 2024): $14.5–16.3 billion expected for distribution
+[S11] U.S. Bankruptcy Court, D. Del., ruling on petition-date valuation of digital-asset claims (2024); bitcoin valued at $16,871
+[S12] FTX Recovery Trust, distribution announcements (Feb 2025, May 2025, 30 Sep 2025, 31 Mar 2026, 31 Jul 2026)
+[S13] FTX estate filings on the sale of its Anthropic shares (2024), reported by The Block: theblock.co/post/298010
+[S14] DOJ seizure of Robinhood shares held by Emergent Fidelity Technologies (Jan 2023), reported by The Block: theblock.co/post/200100
+[S15] U.S. Court of Appeals for the Second Circuit, United States v. Bankman-Fried, No. 24-961 (12 Jun 2026); Supreme Court docket No. 26-349: supremecourt.gov/docket/docketfiles/html/public/26-349.html
+[S16] Release of Caroline Ellison (21 Jan 2026) and sentences of Wang, Singh and Salame, reported by The Block: theblock.co/news/regulation/2026-01-21-former-alameda-research-co-ceo-caroline-ellison-scheduled-for-release-on-wednesday-386529
+[S17] Calculation from S11 and S12: one bitcoin claim ($16,871) × 105% = $17,715; × 120% = $20,245. Bitcoin price around $48,000–50,000 in late December 2026
+[S18] White House statements on a possible pardon (2026), reported by The Block
+[S19] Binance's agreement to acquire FTX (8 Nov 2022) and withdrawal (9 Nov 2022), reported by The Block
+
+Photo of Sam Bankman-Fried: Cointelegraph, 2021, CC BY 3.0, via Wikimedia Commons (File:Sam Bankman-Fried.png). All other images are illustrations; balances, documents and app screens shown on screen are reconstructions for illustration.
+
+Figures are as of the date this video was made (29 December 2026). Bankman-Fried's petition to the Supreme Court is pending.
+Nothing in this video is financial advice. AI tools helped create this video.
+
+#ftx #sambankmanfried #crypto

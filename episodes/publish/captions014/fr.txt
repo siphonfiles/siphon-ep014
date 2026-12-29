@@ -1,0 +1,155 @@
+Le 8 novembre 2022, le patron de l'une des plus grandes plateformes crypto du monde a envoyé un court message à ses équipes.
+Ces 72 dernières heures, écrivait-il, les clients avaient retiré environ 6 milliards de dollars.
+Les autres n'en ont jamais eu l'occasion.
+Les retraits se sont arrêtés.
+Trois jours plus tard, FTX était en faillite.
+Il manquait environ 8,7 milliards de dollars aux clients de sa plateforme principale.
+Voici la partie étrange.
+Aujourd'hui, la plupart de ces clients ont récupéré plus de 100 %.
+Et pourtant, beaucoup vous diront qu'ils ont perdu l'essentiel de ce qu'ils avaient.
+Alors, où sont vraiment passés les 8 milliards ?
+Et d'où vient l'argent qui est revenu ?
+FTX était dirigée par Sam Bankman-Fried.
+Il possédait aussi une société de trading appelée Alameda Research.
+En public, il disait que les deux étaient séparées.
+Alameda était un client comme un autre.
+Dans le code, non.
+Son cofondateur, Gary Wang, a ensuite témoigné qu'en 2019,
+Bankman-Fried avait demandé un réglage spécial.
+Il s'appelait « allow negative ».
+Alameda pouvait continuer à retirer, même avec un solde sous zéro.
+D'autres gros traders avaient des lignes de crédit de quelques millions.
+Celle d'Alameda, a témoigné Wang, a été relevée pas à pas jusqu'à environ 65 milliards de dollars.
+Et l'argent derrière cette ligne de crédit appartenait aux clients de FTX.
+L'argent des clients n'arrivait souvent même pas chez FTX.
+Pendant des années, les dépôts ont été envoyés sur des comptes bancaires contrôlés par Alameda.
+L'un de ces comptes appartenait à une société appelée North Dimension.
+Fin 2021, il avait reçu au moins 1 milliard de dollars de dépôts de clients.
+Imaginez-le simplement.
+Vous envoyez 1 000 dollars pour acheter du bitcoin.
+Votre écran affiche l'argent, et la pièce.
+Mais l'argent lui-même est déjà ailleurs.
+Il travaille pour une société de trading que vous n'avez jamais choisie.
+Tant que seuls quelques clients réclament leur argent en même temps,
+personne ne voit le trou.
+Alors, qu'en a fait Alameda ?
+Au procès, les plus proches de Bankman-Fried l'ont expliqué.
+En 2021, il voulait faire sortir la plateforme rivale Binance de son capital.
+Le prix était d'environ 2,1 milliards de dollars.
+Caroline Ellison, qui dirigeait Alameda,
+a témoigné que de l'argent emprunté à FTX avait aidé à payer.
+Puis sont venus les paris sur des start-up.
+En janvier 2022, il annonçait un fonds de 2 milliards de dollars, FTX Ventures.
+Selon Ellison, cet argent venait lui aussi d'Alameda.
+Certains de ces paris étaient audacieux.
+L'un d'eux : 500 millions de dollars dans une jeune entreprise d'intelligence artificielle appelée Anthropic.
+Un autre : une participation dans l'appli de trading Robinhood.
+546 millions de dollars, empruntés à Alameda.
+Puis il y a eu l'argent parti directement aux dirigeants.
+Selon les documents de la faillite,
+Alameda a prêté 1 milliard de dollars à Bankman-Fried à titre personnel.
+2,3 milliards de plus sont allés à une société qu'il contrôlait.
+543 millions à son directeur de l'ingénierie, Nishad Singh.
+Aux Bahamas, où FTX était installée,
+le groupe a dépensé plus de 240 millions de dollars en immobilier.
+Un seul penthouse a coûté 30 millions.
+Et plus de 100 millions sont partis en dons politiques aux États-Unis,
+passés par de soi-disant prêts.
+Les enquêteurs n'ont trouvé aucun signe de remboursement.
+Puis des contrats de sponsoring, et même un stade.
+Nishad Singh a témoigné que l'argent des clients avait servi à tout cela.
+Puis, au printemps 2022, le marché crypto s'est effondré.
+Les prêteurs qui avaient confié des milliards à Alameda les voulaient en retour.
+Tous en même temps.
+Des prêteurs crypto comme Genesis rappelaient leurs prêts.
+Ellison a témoigné que le seul moyen de les rembourser était l'argent des clients de FTX.
+Et que Bankman-Fried lui avait dit de le faire.
+En juin, a-t-elle dit, Alameda devait aux clients de FTX environ 9,9 milliards de dollars.
+Quand un prêteur a demandé un bilan,
+elle a préparé sept versions différentes.
+Celle qui a été envoyée rendait le trou bien plus difficile à voir.
+Selon les enquêteurs de la faillite,
+en août 2022, les dirigeants savaient qu'il manquait plus de 8 milliards de dollars des clients.
+Dans les comptes d'Alameda,
+une partie du trou se trouvait sur un compte attribué à un « ami coréen ».
+Les enquêteurs l'ont qualifié de fictif.
+Il affichait 8,9 milliards de dollars.
+Ils ont continué. Trois mois de plus.
+Le 2 novembre, un site d'information a publié le bilan d'Alameda.
+Des milliards étaient dans le propre jeton de FTX.
+Quatre jours plus tard, Binance a annoncé qu'il vendrait tous ses jetons.
+Les clients se sont rués vers la sortie.
+Le 8 novembre, Binance a accepté de racheter FTX.
+Le lendemain, il a renoncé.
+6 milliards de dollars sont sortis en trois jours.
+Puis la porte s'est fermée.
+Le 11 novembre, FTX s'est déclarée en faillite.
+Bankman-Fried a démissionné.
+L'homme appelé pour faire le ménage était John Ray,
+qui avait fait le même travail chez Enron.
+Il a dit n'avoir jamais vu un échec aussi complet des contrôles internes.
+En décembre, Bankman-Fried a été arrêté aux Bahamas
+et emmené en avion à New York pour y être jugé.
+Un an plus tard, un jury new-yorkais a déclaré Bankman-Fried coupable des sept chefs d'accusation.
+Le juge l'a condamné à 25 ans.
+Et a ordonné la confiscation de 11 milliards de dollars.
+Maintenant, la deuxième question.
+Si 8 milliards de dollars avaient disparu, comment les clients ont-ils récupéré plus de 100 % ?
+Parce que l'essentiel n'avait pas été brûlé.
+Il avait été dépensé en choses.
+Et beaucoup de ces choses pouvaient être vendues.
+L'équipe de Ray a traqué chaque participation, chaque jeton, chaque propriété
+et tous ceux qui avaient été payés avec l'argent des clients.
+Les actions Anthropic étaient les plus connues.
+Achetées 500 millions de dollars.
+Revendues par la faillite en 2024 pour environ 1,3 milliard de dollars.
+Si elle les avait gardées, elles vaudraient aujourd'hui bien plus.
+Mais une faillite paie des dettes.
+Elle ne garde pas de paris.
+Les actions Robinhood ont été saisies par le ministère de la Justice.
+En 2024, la faillite comptait avoir entre 14,5 et 16,3 milliards de dollars à distribuer.
+Plus que ce qu'elle devait.
+L'essentiel venait de la vente de ce qu'Alameda et FTX Ventures avaient acheté,
+et de procès.
+Les paiements ont commencé en février 2025.
+Puis est venue la grande vague de mai, et trois autres ensuite.
+Fin 2026, cinq vagues ont versé près de 11 milliards de dollars.
+Sur le papier, les clients de la plateforme principale en sont à 105 %.
+Les petits comptes, à 120 %.
+Mais il y a un piège.
+Les clients n'ont pas été remboursés en crypto.
+Ils ont été payés en dollars.
+Et le tribunal a évalué chaque pièce à son prix du jour de la faillite de FTX.
+C'était près du point bas du marché.
+Un bitcoin a été compté 16 871 dollars.
+Un client qui avait un bitcoin a donc récupéré environ 17 700 dollars.
+Ou environ 20 000 dollars, sur un petit compte.
+Au moment où nous faisons cette vidéo, un bitcoin vaut autour de 50 000 dollars.
+Plus du double.
+Sur le papier, plus de 100 %.
+Pour qui détenait du bitcoin, c'est moins de la moitié.
+Bankman-Fried a toujours soutenu qu'il y avait assez d'argent depuis le début.
+Que FTX manquait de liquidités, sans être en faillite.
+Les remboursements, disent ses avocats, le prouvent.
+Les tribunaux ne sont pas d'accord.
+La cour d'appel a dit que les clients avaient été escroqués dès que leur argent avait été pris sans leur accord.
+Qu'il soit revenu plus tard n'y change rien.
+En juin 2026, elle a confirmé sa condamnation.
+Il a maintenant demandé à la Cour suprême d'examiner son cas.
+Il a aussi demandé une grâce présidentielle.
+La Maison-Blanche a dit qu'aucune n'était prévue.
+Les juges doivent en discuter à huis clos le 8 janvier 2027.
+Les autres sont pour la plupart passés à autre chose.
+Gary Wang et Nishad Singh ont coopéré et ont échappé à la prison.
+Ryan Salame, qui dirigeait les activités de FTX aux Bahamas et n'a pas coopéré,
+a pris 7,5 ans.
+Caroline Ellison a purgé environ 14 mois et a été libérée en janvier 2026.
+Et les paiements ne sont pas terminés.
+Le trust dit que d'autres vont suivre.
+Alors, où sont passés les 8 milliards de dollars ?
+Dans une société de trading, un rachat, un fonds, des actions,
+un penthouse et une pile de prêts aux dirigeants.
+Une grande partie a été retrouvée, puis vendue.
+Mais pour les clients, c'est revenu plus petit que ce qu'ils avaient perdu.
+Ici Siphon Files.
+Chaque affirmation de cette vidéo est sourcée dans la description.

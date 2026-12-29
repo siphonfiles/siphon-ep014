@@ -1,0 +1,619 @@
+1
+00:00:00,600 --> 00:00:07,418
+Em 8 de novembro de 2022, o chefe de uma das maiores corretoras de criptomoedas do mundo mandou uma mensagem curta à equipe.
+
+2
+00:00:07,778 --> 00:00:13,012
+Nas últimas 72 horas, escreveu ele, os clientes tinham sacado cerca de 6 bilhões de dólares.
+
+3
+00:00:13,372 --> 00:00:15,544
+Os outros nunca tiveram a chance.
+
+4
+00:00:15,544 --> 00:00:16,687
+Os saques pararam.
+
+5
+00:00:16,687 --> 00:00:18,687
+Três dias depois, a FTX estava falida.
+
+6
+00:00:19,047 --> 00:00:23,010
+Faltavam cerca de 8,7 bilhões de dólares aos clientes da sua corretora principal.
+
+7
+00:00:23,370 --> 00:00:24,780
+Aqui está a parte estranha.
+
+8
+00:00:24,780 --> 00:00:28,657
+Hoje, a maioria desses clientes recebeu de volta mais de 100%.
+
+9
+00:00:29,017 --> 00:00:32,151
+E mesmo assim, muitos vão dizer que perderam quase tudo o que tinham.
+
+10
+00:00:32,511 --> 00:00:34,626
+Então, para onde foram de fato os 8 bilhões?
+
+11
+00:00:34,626 --> 00:00:37,216
+E de onde veio o dinheiro que voltou?
+
+12
+00:00:42,466 --> 00:00:44,703
+A FTX era comandada por Sam Bankman-Fried.
+
+13
+00:00:44,703 --> 00:00:48,296
+Ele também era dono de uma trading chamada Alameda Research.
+
+14
+00:00:48,656 --> 00:00:51,148
+Em público, dizia que as duas eram mantidas separadas.
+
+15
+00:00:51,148 --> 00:00:53,350
+A Alameda seria um cliente como qualquer outro.
+
+16
+00:00:53,710 --> 00:00:55,171
+No código, não era.
+
+17
+00:00:55,171 --> 00:00:58,727
+Seu cofundador, Gary Wang, testemunhou depois que em 2019,
+
+18
+00:00:58,727 --> 00:01:01,394
+Bankman-Fried pediu uma configuração especial.
+
+19
+00:01:01,754 --> 00:01:03,335
+Ela se chamava “allow negative”.
+
+20
+00:01:03,335 --> 00:01:07,313
+Significava que a Alameda podia continuar sacando mesmo com o saldo abaixo de zero.
+
+21
+00:01:07,673 --> 00:01:10,873
+Outros grandes traders tinham linhas de crédito de milhões.
+
+22
+00:01:10,873 --> 00:01:15,390
+A da Alameda, testemunhou Wang, foi elevada passo a passo até cerca de 65 bilhões de dólares.
+
+23
+00:01:15,750 --> 00:01:19,537
+E o dinheiro por trás dessa linha de crédito era dos clientes da FTX.
+
+24
+00:01:19,897 --> 00:01:22,566
+O dinheiro dos clientes muitas vezes nem chegava à FTX.
+
+25
+00:01:22,566 --> 00:01:26,752
+Durante anos, os depósitos foram enviados para contas bancárias controladas pela Alameda.
+
+26
+00:01:27,112 --> 00:01:30,899
+Uma dessas contas era de uma empresa chamada North Dimension.
+
+27
+00:01:30,899 --> 00:01:35,251
+Até o fim de 2021, ela tinha recebido pelo menos 1 bilhão de dólares em depósitos de clientes.
+
+28
+00:01:35,611 --> 00:01:36,701
+Pense de forma simples.
+
+29
+00:01:36,701 --> 00:01:38,579
+Você envia 1.000 dólares para comprar bitcoin.
+
+30
+00:01:38,579 --> 00:01:41,123
+Sua tela mostra o dinheiro e a moeda.
+
+31
+00:01:41,483 --> 00:01:43,829
+Mas o dinheiro em si já está em outro lugar.
+
+32
+00:01:43,829 --> 00:01:45,975
+Trabalhando para uma trading que você nunca escolheu.
+
+33
+00:01:46,335 --> 00:01:49,974
+Enquanto só poucos clientes pedem o dinheiro ao mesmo tempo,
+
+34
+00:01:49,974 --> 00:01:51,082
+ninguém vê o buraco.
+
+35
+00:01:53,582 --> 00:01:55,440
+E o que a Alameda fez com ele?
+
+36
+00:01:55,440 --> 00:01:59,157
+No julgamento, as pessoas mais próximas de Bankman-Fried explicaram.
+
+37
+00:01:59,517 --> 00:02:04,542
+Em 2021, ele queria tirar a corretora rival Binance de sua lista de acionistas.
+
+38
+00:02:04,542 --> 00:02:06,753
+O preço foi de cerca de 2,1 bilhões de dólares.
+
+39
+00:02:07,113 --> 00:02:09,089
+Caroline Ellison, que comandava a Alameda,
+
+40
+00:02:09,089 --> 00:02:12,402
+testemunhou que dinheiro emprestado da FTX ajudou a pagar.
+
+41
+00:02:12,762 --> 00:02:14,844
+Depois vieram as apostas em startups.
+
+42
+00:02:14,844 --> 00:02:19,626
+Em janeiro de 2022, ele anunciou um fundo de 2 bilhões de dólares, a FTX Ventures.
+
+43
+00:02:19,986 --> 00:02:22,994
+Segundo Ellison, esse dinheiro também veio da Alameda.
+
+44
+00:02:23,354 --> 00:02:25,159
+Algumas dessas apostas eram ousadas.
+
+45
+00:02:25,159 --> 00:02:30,202
+Uma foi de 500 milhões de dólares numa jovem empresa de inteligência artificial chamada Anthropic.
+
+46
+00:02:30,562 --> 00:02:34,049
+Outra foi uma participação no app de investimentos Robinhood.
+
+47
+00:02:34,049 --> 00:02:36,611
+546 milhões de dólares, emprestados da Alameda.
+
+48
+00:02:36,971 --> 00:02:39,677
+Depois houve o dinheiro que foi direto para quem estava no topo.
+
+49
+00:02:40,037 --> 00:02:42,016
+Segundo os documentos da falência,
+
+50
+00:02:42,016 --> 00:02:44,710
+a Alameda emprestou a Bankman-Fried 1 bilhão de dólares em seu nome.
+
+51
+00:02:45,070 --> 00:02:48,764
+Outros 2,3 bilhões foram para uma empresa controlada por ele.
+
+52
+00:02:48,764 --> 00:02:52,388
+543 milhões para seu chefe de engenharia, Nishad Singh.
+
+53
+00:02:52,748 --> 00:02:55,230
+Nas Bahamas, onde a FTX tinha sede,
+
+54
+00:02:55,230 --> 00:02:58,746
+o grupo gastou mais de 240 milhões de dólares em imóveis.
+
+55
+00:02:58,746 --> 00:03:01,297
+Só uma cobertura custou 30 milhões.
+
+56
+00:03:01,657 --> 00:03:05,513
+E mais de 100 milhões foram para doações políticas nos EUA,
+
+57
+00:03:05,513 --> 00:03:07,325
+passadas por supostos empréstimos.
+
+58
+00:03:07,325 --> 00:03:10,246
+Os investigadores não encontraram sinal de que tenham sido pagos.
+
+59
+00:03:10,606 --> 00:03:13,401
+Depois, contratos de patrocínio e até um estádio.
+
+60
+00:03:13,401 --> 00:03:16,923
+Nishad Singh testemunhou que dinheiro de clientes entrou em tudo isso.
+
+61
+00:03:19,423 --> 00:03:23,108
+Então, na primavera de 2022, o mercado cripto despencou.
+
+62
+00:03:23,468 --> 00:03:26,629
+Os credores que tinham dado bilhões à Alameda queriam o dinheiro de volta.
+
+63
+00:03:26,629 --> 00:03:27,332
+Todos de uma vez.
+
+64
+00:03:27,692 --> 00:03:30,608
+Credores cripto como a Genesis cobravam seus empréstimos.
+
+65
+00:03:30,968 --> 00:03:35,396
+Ellison testemunhou que o único jeito de pagá-los era com o dinheiro dos clientes da FTX.
+
+66
+00:03:35,396 --> 00:03:37,665
+E que Bankman-Fried mandou que ela fizesse isso.
+
+67
+00:03:38,025 --> 00:03:43,057
+Em junho, disse ela, a Alameda devia aos clientes da FTX cerca de 9,9 bilhões de dólares.
+
+68
+00:03:43,417 --> 00:03:45,552
+Quando um credor pediu um balanço,
+
+69
+00:03:45,552 --> 00:03:47,483
+ela preparou sete versões diferentes.
+
+70
+00:03:47,483 --> 00:03:50,024
+A que foi enviada deixava o buraco muito mais difícil de ver.
+
+71
+00:03:50,384 --> 00:03:52,714
+Segundo os investigadores da massa falida,
+
+72
+00:03:52,714 --> 00:03:57,955
+em agosto de 2022 os executivos sabiam que faltavam mais de 8 bilhões de dólares dos clientes.
+
+73
+00:03:58,315 --> 00:03:59,602
+Nos registros da Alameda,
+
+74
+00:03:59,602 --> 00:04:04,261
+parte do buraco ficava numa conta atribuída a um “amigo coreano”.
+
+75
+00:04:04,261 --> 00:04:06,407
+Os investigadores a chamaram de fictícia.
+
+76
+00:04:06,407 --> 00:04:07,817
+Ela mostrava 8,9 bilhões de dólares.
+
+77
+00:04:08,177 --> 00:04:10,410
+Eles continuaram. Por mais três meses.
+
+78
+00:04:10,770 --> 00:04:14,761
+Em 2 de novembro, um site de notícias publicou o balanço da Alameda.
+
+79
+00:04:14,761 --> 00:04:17,313
+Bilhões estavam no próprio token da FTX.
+
+80
+00:04:17,673 --> 00:04:21,339
+Quatro dias depois, a Binance disse que venderia todos os seus tokens.
+
+81
+00:04:21,339 --> 00:04:22,936
+Os clientes correram para a saída.
+
+82
+00:04:23,296 --> 00:04:25,802
+Em 8 de novembro, a Binance aceitou comprar a FTX.
+
+83
+00:04:25,802 --> 00:04:27,575
+No dia seguinte, desistiu.
+
+84
+00:04:27,935 --> 00:04:30,193
+6 bilhões de dólares saíram em três dias.
+
+85
+00:04:30,193 --> 00:04:31,774
+Então a porta se fechou.
+
+86
+00:04:32,134 --> 00:04:35,736
+Em 11 de novembro, a FTX pediu falência.
+
+87
+00:04:35,736 --> 00:04:37,756
+Bankman-Fried renunciou.
+
+88
+00:04:38,116 --> 00:04:40,361
+O homem chamado para arrumar a casa foi John Ray,
+
+89
+00:04:40,361 --> 00:04:42,402
+que tinha feito o mesmo trabalho na Enron.
+
+90
+00:04:42,402 --> 00:04:46,075
+Ele disse que nunca tinha visto uma falha tão completa dos controles corporativos.
+
+91
+00:04:46,435 --> 00:04:49,718
+Em dezembro, Bankman-Fried foi preso nas Bahamas
+
+92
+00:04:49,718 --> 00:04:51,987
+e levado de avião a Nova York para responder às acusações.
+
+93
+00:04:52,347 --> 00:04:56,782
+Um ano depois, um júri em Nova York condenou Bankman-Fried pelas sete acusações.
+
+94
+00:04:57,142 --> 00:04:59,261
+O juiz lhe deu 25 anos.
+
+95
+00:04:59,261 --> 00:05:02,212
+E ordenou o confisco de 11 bilhões de dólares.
+
+96
+00:05:04,712 --> 00:05:06,532
+Agora, a segunda pergunta.
+
+97
+00:05:06,532 --> 00:05:10,981
+Se 8 bilhões de dólares tinham sumido, como os clientes receberam mais de 100% de volta?
+
+98
+00:05:11,341 --> 00:05:12,969
+Porque a maior parte não foi queimada.
+
+99
+00:05:12,969 --> 00:05:14,350
+Foi gasta em coisas.
+
+100
+00:05:14,350 --> 00:05:16,274
+E muitas dessas coisas podiam ser vendidas.
+
+101
+00:05:16,634 --> 00:05:20,086
+A equipe de Ray foi atrás de cada participação, cada token, cada imóvel
+
+102
+00:05:20,086 --> 00:05:22,770
+e de qualquer um que tivesse sido pago com dinheiro de clientes.
+
+103
+00:05:23,130 --> 00:05:25,883
+As ações da Anthropic foram as mais famosas.
+
+104
+00:05:25,883 --> 00:05:27,456
+Compradas por 500 milhões de dólares.
+
+105
+00:05:27,456 --> 00:05:30,734
+Vendidas pela massa falida em 2024 por cerca de 1,3 bilhão de dólares.
+
+106
+00:05:31,094 --> 00:05:35,232
+Se tivessem ficado com elas, hoje valeriam muitas vezes mais.
+
+107
+00:05:35,232 --> 00:05:36,864
+Mas uma falência paga dívidas.
+
+108
+00:05:36,864 --> 00:05:38,437
+Não guarda apostas.
+
+109
+00:05:38,797 --> 00:05:41,552
+As ações da Robinhood foram apreendidas pelo Departamento de Justiça.
+
+110
+00:05:41,912 --> 00:05:49,173
+Em 2024, a massa falida disse que esperava ter entre 14,5 e 16,3 bilhões de dólares para distribuir.
+
+111
+00:05:49,173 --> 00:05:50,642
+Mais do que devia.
+
+112
+00:05:51,002 --> 00:05:54,889
+A maior parte veio da venda do que a Alameda e a FTX Ventures tinham comprado
+
+113
+00:05:54,889 --> 00:05:55,888
+e de processos.
+
+114
+00:05:56,248 --> 00:05:58,475
+Os pagamentos começaram em fevereiro de 2025.
+
+115
+00:05:58,475 --> 00:06:02,142
+Depois veio a grande rodada de maio e mais três depois dela.
+
+116
+00:06:02,502 --> 00:06:07,376
+No fim de 2026, cinco rodadas pagaram quase 11 bilhões de dólares.
+
+117
+00:06:07,736 --> 00:06:12,815
+No papel, os clientes da corretora principal estão agora em 105%.
+
+118
+00:06:12,815 --> 00:06:15,132
+As contas menores, em 120%.
+
+119
+00:06:15,492 --> 00:06:16,572
+Mas há um porém.
+
+120
+00:06:16,572 --> 00:06:18,623
+Os clientes não foram pagos em cripto.
+
+121
+00:06:18,623 --> 00:06:20,026
+Foram pagos em dólares.
+
+122
+00:06:20,386 --> 00:06:24,105
+E o tribunal avaliou cada moeda pelo preço do dia em que a FTX faliu.
+
+123
+00:06:24,105 --> 00:06:26,266
+Isso foi perto do fundo do mercado.
+
+124
+00:06:26,626 --> 00:06:31,045
+Um bitcoin foi contado como 16.871 dólares.
+
+125
+00:06:31,405 --> 00:06:36,067
+Então um cliente que tinha um bitcoin recebeu cerca de 17.700 dólares.
+
+126
+00:06:36,067 --> 00:06:39,093
+Ou cerca de 20.000 dólares, numa conta pequena.
+
+127
+00:06:39,453 --> 00:06:42,725
+Enquanto fazemos este vídeo, um bitcoin vale por volta de 50.000 dólares.
+
+128
+00:06:42,725 --> 00:06:43,930
+Mais que o dobro.
+
+129
+00:06:44,290 --> 00:06:45,937
+O papel diz mais de 100%.
+
+130
+00:06:45,937 --> 00:06:49,232
+Para quem tinha bitcoin, é menos da metade.
+
+131
+00:06:51,732 --> 00:06:55,485
+Bankman-Fried sempre argumentou que sempre houve dinheiro suficiente.
+
+132
+00:06:55,485 --> 00:06:57,523
+Que faltava caixa à FTX, mas que ela não estava quebrada.
+
+133
+00:06:57,883 --> 00:07:00,481
+Os pagamentos, dizem seus advogados, provam isso.
+
+134
+00:07:00,841 --> 00:07:01,933
+Os tribunais discordam.
+
+135
+00:07:01,933 --> 00:07:07,558
+O tribunal de apelação disse que os clientes foram fraudados no momento em que o dinheiro foi tirado sem o consentimento deles.
+
+136
+00:07:07,558 --> 00:07:10,125
+O fato de ter voltado depois não muda isso.
+
+137
+00:07:10,485 --> 00:07:13,112
+Em junho de 2026, ele manteve a condenação.
+
+138
+00:07:13,112 --> 00:07:16,615
+Agora ele pediu à Suprema Corte que ouça o caso.
+
+139
+00:07:16,975 --> 00:07:19,319
+Também pediu um perdão presidencial.
+
+140
+00:07:19,319 --> 00:07:22,090
+A Casa Branca disse que não há planos para isso.
+
+141
+00:07:22,450 --> 00:07:27,092
+Os juízes devem discutir o caso em sessão fechada em 8 de janeiro de 2027.
+
+142
+00:07:27,452 --> 00:07:29,307
+Os outros, em sua maioria, seguiram em frente.
+
+143
+00:07:29,307 --> 00:07:32,902
+Gary Wang e Nishad Singh cooperaram e escaparam da prisão.
+
+144
+00:07:33,262 --> 00:07:38,617
+Ryan Salame, que comandava o negócio da FTX nas Bahamas e não cooperou,
+
+145
+00:07:38,617 --> 00:07:39,644
+pegou 7,5 anos.
+
+146
+00:07:40,004 --> 00:07:45,272
+Caroline Ellison cumpriu cerca de 14 meses e saiu livre em janeiro de 2026.
+
+147
+00:07:45,632 --> 00:07:47,150
+E os pagamentos não terminaram.
+
+148
+00:07:47,150 --> 00:07:48,899
+O trust diz que ainda virão mais.
+
+149
+00:07:52,799 --> 00:07:54,381
+Então, para onde foram os 8 bilhões de dólares?
+
+150
+00:07:54,741 --> 00:07:57,706
+Para uma trading, uma recompra, um fundo, umas ações,
+
+151
+00:07:57,706 --> 00:08:01,429
+uma cobertura e uma pilha de empréstimos para quem estava no topo.
+
+152
+00:08:01,789 --> 00:08:03,329
+Boa parte foi encontrada e vendida.
+
+153
+00:08:03,329 --> 00:08:07,153
+Mas, para os clientes, voltou como algo menor do que o que perderam.
+
+154
+00:08:07,513 --> 00:08:08,646
+Este é o Siphon Files.
+
+155
+00:08:08,646 --> 00:08:11,666
+Cada afirmação deste vídeo tem fonte na descrição.

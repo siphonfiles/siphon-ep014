@@ -1,0 +1,155 @@
+8 Kasım 2022'de dünyanın en büyük kripto borsalarından birinin patronu çalışanlarına kısa bir mesaj gönderdi.
+Son 72 saatte, diye yazdı, müşteriler yaklaşık 6 milyar dolar çekmişti.
+Geri kalanlar bu fırsatı hiç bulamadı.
+Para çekimleri durdu.
+Üç gün sonra FTX iflas etmişti.
+Ana borsanın müşterilerine yaklaşık 8,7 milyar dolar eksikti.
+İşin garip yanı şu.
+Bugün bu müşterilerin çoğu yüzde 100'den fazlasını geri aldı.
+Yine de birçoğu size sahip olduklarının çoğunu kaybettiklerini söyleyecek.
+Peki 8 milyar aslında nereye gitti?
+Ve geri dönen para nereden geldi?
+FTX'i Sam Bankman-Fried yönetiyordu.
+Alameda Research adlı bir alım satım şirketinin de sahibiydi.
+Kamuoyuna ikisinin ayrı tutulduğunu söylüyordu.
+Alameda da herkes gibi bir müşteriydi.
+Kodda ise öyle değildi.
+Kurucu ortağı Gary Wang daha sonra 2019'da,
+Bankman-Fried'in özel bir ayar istediğini ifade etti.
+Adı “allow negative”ti.
+Alameda bakiyesi sıfırın altındayken bile para çekmeye devam edebiliyordu.
+Diğer büyük yatırımcıların kredi limitleri milyonlarla ölçülüyordu.
+Wang'ın ifadesine göre Alameda'nınki adım adım yaklaşık 65 milyar dolara çıkarıldı.
+Ve o kredi limitinin arkasındaki para FTX müşterilerine aitti.
+Müşteri parası çoğu zaman FTX'e bile ulaşmıyordu.
+Yıllarca mevduatlar Alameda'nın kontrolündeki banka hesaplarına gönderildi.
+Bu hesaplardan biri North Dimension adlı bir şirkete aitti.
+2021 sonuna kadar en az 1 milyar dolar müşteri mevduatı almıştı.
+Basitçe düşünün.
+Bitcoin almak için 1.000 dolar gönderiyorsunuz.
+Ekranınız parayı ve coini gösteriyor.
+Ama paranın kendisi çoktan başka bir yerde.
+Hiç seçmediğiniz bir alım satım şirketi için çalışıyor.
+Aynı anda yalnızca birkaç müşteri parasını istediği sürece,
+kimse deliği görmüyor.
+Peki Alameda bu parayla ne yaptı?
+Davada Bankman-Fried'e en yakın kişiler bunu anlattı.
+2021'de rakip borsa Binance'i ortaklarından çıkarmak istedi.
+Bedeli yaklaşık 2,1 milyar dolardı.
+Alameda'yı yöneten Caroline Ellison,
+FTX'ten borç alınan paranın ödemeye yardım ettiğini ifade etti.
+Sonra girişim bahisleri geldi.
+Ocak 2022'de 2 milyar dolarlık bir fon duyurdu: FTX Ventures.
+Ellison'a göre o para da Alameda'dan geldi.
+Bu bahislerin bazıları cüretkârdı.
+Biri, Anthropic adlı genç bir yapay zekâ şirketine 500 milyon dolardı.
+Bir diğeri, alım satım uygulaması Robinhood'da bir hisseydi.
+546 milyon dolar, Alameda'dan borç alınarak.
+Sonra doğrudan tepedekilere giden para vardı.
+İflas belgelerine göre
+Alameda, Bankman-Fried'e şahsen 1 milyar dolar borç verdi.
+Bir 2,3 milyar da onun kontrolündeki bir şirkete gitti.
+543 milyon, mühendislik şefi Nishad Singh'e.
+FTX'in merkezinin bulunduğu Bahamalar'da
+grup mülklere 240 milyon dolardan fazla harcadı.
+Tek bir çatı katı 30 milyona mal oldu.
+Ve 100 milyonun üzerinde para ABD'deki siyasi bağışlara gitti,
+sözde krediler üzerinden.
+Soruşturmacılar bunların geri ödendiğine dair hiçbir iz bulamadı.
+Sonra sponsorluk anlaşmaları, hatta bir stadyum.
+Nishad Singh, bunların hepsine müşteri parası girdiğini ifade etti.
+Sonra 2022 baharında kripto piyasası çöktü.
+Alameda'ya milyarlar veren alacaklılar paralarını geri istedi.
+Hepsi aynı anda.
+Genesis gibi kripto borç verenler kredilerini geri çağırıyordu.
+Ellison, onlara ödeme yapmanın tek yolunun FTX müşterilerinin parası olduğunu ifade etti.
+Ve bunu yapmasını Bankman-Fried'in söylediğini.
+Haziran itibarıyla, dedi, Alameda FTX müşterilerine yaklaşık 9,9 milyar dolar borçluydu.
+Bir alacaklı bilanço istediğinde,
+yedi farklı versiyon hazırladı.
+Gönderilen versiyon deliği görmeyi çok daha zorlaştırıyordu.
+İflas masası soruşturmacılarına göre
+Ağustos 2022'de yöneticiler 8 milyar dolardan fazla müşteri parasının eksik olduğunu biliyordu.
+Alameda'nın kayıtlarında
+deliğin bir kısmı bir “Koreli arkadaşa” ait gösterilen bir hesapta duruyordu.
+Soruşturmacılar bunu sahte olarak nitelendirdi.
+Hesapta 8,9 milyar dolar görünüyordu.
+Devam ettiler. Üç ay daha.
+2 Kasım'da bir haber sitesi Alameda'nın bilançosunu yayımladı.
+Milyarlarcası FTX'in kendi tokenındaydı.
+Dört gün sonra Binance tüm tokenlarını satacağını açıkladı.
+Müşteriler çıkışa koştu.
+8 Kasım'da Binance FTX'i satın almayı kabul etti.
+Ertesi gün vazgeçti.
+Üç günde 6 milyar dolar çıktı.
+Sonra kapı kapandı.
+11 Kasım'da FTX iflas başvurusu yaptı.
+Bankman-Fried istifa etti.
+Ortalığı toparlamak için getirilen kişi John Ray'di,
+bir zamanlar aynı işi Enron'da yapmıştı.
+Kurumsal denetimlerin bu kadar tamamen çöktüğünü hiç görmediğini söyledi.
+Aralık'ta Bankman-Fried Bahamalar'da tutuklandı
+ve suçlamalarla yüzleşmek üzere uçakla New York'a götürüldü.
+Bir yıl sonra New York'ta bir jüri Bankman-Fried'i yedi suçlamanın hepsinden suçlu buldu.
+Hâkim ona 25 yıl verdi.
+Ve 11 milyar dolara el konulmasına hükmetti.
+Şimdi ikinci soru.
+8 milyar dolar yok olduysa, müşteriler nasıl yüzde 100'den fazlasını geri aldı?
+Çünkü çoğu yakılmamıştı.
+Bir şeylere harcanmıştı.
+Ve o şeylerin çoğu satılabilirdi.
+Ray'in ekibi her hissenin, her tokenın, her mülkün
+ve müşteri parasıyla ödeme almış herkesin peşine düştü.
+En ünlüsü Anthropic hisseleriydi.
+500 milyon dolara alınmıştı.
+İflas masası tarafından 2024'te yaklaşık 1,3 milyar dolara satıldı.
+Elde tutulsaydı, bugün kat kat değerli olurdu.
+Ama iflas borç öder.
+Bahis tutmaz.
+Robinhood hisselerine Adalet Bakanlığı el koydu.
+2024'te iflas masası dağıtacak 14,5 ile 16,3 milyar dolar arasında para beklediğini söyledi.
+Borçlu olduğundan fazla.
+Çoğu, Alameda ve FTX Ventures'ın satın aldıklarının satışından
+ve davalardan geldi.
+Ödemeler Şubat 2025'te başladı.
+Sonra Mayıs'taki büyük tur ve ardından üç tur daha geldi.
+2026 sonu itibarıyla beş tur yaklaşık 11 milyar dolar ödedi.
+Kâğıt üzerinde ana borsanın müşterileri şimdi yüzde 105'te.
+Küçük hesaplar yüzde 120'de.
+Ama bir püf noktası var.
+Müşterilere kripto olarak ödeme yapılmadı.
+Dolarla ödendi.
+Ve mahkeme her coini FTX'in iflas ettiği günkü fiyatından değerlendirdi.
+Bu, piyasanın dibine yakındı.
+Bir bitcoin 16.871 dolar sayıldı.
+Yani bir bitcoini olan müşteri yaklaşık 17.700 dolar geri aldı.
+Ya da küçük bir hesapta yaklaşık 20.000 dolar.
+Bu videoyu hazırlarken bir bitcoin 50.000 dolar civarında.
+İki katından fazla.
+Kâğıt yüzde 100'ün üzerinde diyor.
+Bitcoin tutan biri için yarıdan az.
+Bankman-Fried her zaman paranın baştan beri yeterli olduğunu savundu.
+FTX'in iflas etmediğini, sadece nakit sıkıntısı çektiğini.
+Avukatlarına göre geri ödemeler bunu kanıtlıyor.
+Mahkemeler aynı fikirde değil.
+İstinaf mahkemesi, müşterilerin paraları rızaları olmadan alındığı anda dolandırıldığını söyledi.
+Paranın sonradan geri dönmesi bunu değiştirmiyor.
+Haziran 2026'da mahkûmiyetini onadı.
+Şimdi Yüksek Mahkeme'den davasını görmesini istedi.
+Bir cumhurbaşkanlığı affı da talep etti.
+Beyaz Saray böyle bir plan olmadığını söyledi.
+Yargıçların konuyu 8 Ocak 2027'de kapalı kapılar ardında görüşmesi bekleniyor.
+Diğerleri büyük ölçüde hayatlarına devam etti.
+Gary Wang ve Nishad Singh iş birliği yaptı ve hapisten kurtuldu.
+FTX'in Bahamalar'daki işini yöneten ve iş birliği yapmayan Ryan Salame
+7,5 yıl aldı.
+Caroline Ellison yaklaşık 14 ay yattı ve Ocak 2026'da serbest kaldı.
+Ve ödemeler bitmedi.
+Vakıf daha fazlasının geleceğini söylüyor.
+Peki 8 milyar dolar nereye gitti?
+Bir alım satım şirketine, bir hisse geri alımına, bir fona, hisselere,
+bir çatı katına ve tepedekilere bir yığın krediye.
+Çoğu bulundu ve satıldı.
+Ama müşteriler için kaybettiklerinden daha küçük olarak geri döndü.
+Burası Siphon Files.
+Bu videodaki her iddianın kaynağı açıklamada.

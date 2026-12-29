@@ -1,0 +1,155 @@
+Pe 8 noiembrie 2022, șeful uneia dintre cele mai mari burse crypto din lume le-a trimis angajaților un mesaj scurt.
+În ultimele 72 de ore, scria el, clienții retrăseseră aproximativ 6 miliarde de dolari.
+Ceilalți n-au mai apucat.
+Retragerile s-au oprit.
+Trei zile mai târziu, FTX era în faliment.
+Clienților bursei principale le lipseau circa 8,7 miliarde de dolari.
+Iată partea ciudată.
+Astăzi, majoritatea acestor clienți au primit înapoi peste 100%.
+Și totuși, mulți îți vor spune că au pierdut cea mai mare parte din ce aveau.
+Deci unde s-au dus, de fapt, cele 8 miliarde?
+Și de unde au venit banii care s-au întors?
+FTX era condus de Sam Bankman-Fried.
+Tot el deținea o firmă de tranzacționare numită Alameda Research.
+În public, spunea că cele două sunt ținute separat.
+Alameda era un client ca oricare altul.
+În cod, nu era.
+Cofondatorul său, Gary Wang, a declarat mai târziu că în 2019,
+Bankman-Fried a cerut o setare specială.
+Se numea „allow negative”.
+Însemna că Alameda putea retrage bani chiar și cu soldul sub zero.
+Alți traderi mari aveau linii de credit de ordinul milioanelor.
+A Alamedei, a declarat Wang, a fost mărită treptat până la circa 65 de miliarde de dolari.
+Iar banii din spatele acelei linii de credit erau ai clienților FTX.
+Banii clienților adesea nici nu ajungeau la FTX.
+Ani la rând, depozitele au fost trimise în conturi bancare controlate de Alameda.
+Unul dintre aceste conturi era al unei firme numite North Dimension.
+Până la sfârșitul lui 2021, primise cel puțin 1 miliard de dolari din depozitele clienților.
+Gândește-te simplu.
+Trimiți 1.000 de dolari ca să cumperi bitcoin.
+Pe ecran vezi banii și moneda.
+Dar banii în sine sunt deja în altă parte.
+Lucrează pentru o firmă de tranzacționare pe care n-ai ales-o.
+Cât timp doar câțiva clienți își cer banii în același timp,
+nimeni nu vede gaura.
+Și ce a făcut Alameda cu ei?
+La proces, oamenii cei mai apropiați de Bankman-Fried au explicat totul.
+În 2021, voia ca bursa rivală Binance să iasă din acționariatul său.
+Prețul a fost de circa 2,1 miliarde de dolari.
+Caroline Ellison, care conducea Alameda,
+a declarat că bani împrumutați de la FTX au ajutat la plată.
+Au urmat pariurile pe start-upuri.
+În ianuarie 2022, a anunțat un fond de 2 miliarde de dolari, FTX Ventures.
+Potrivit lui Ellison, și acei bani au venit de la Alameda.
+Unele dintre pariuri erau îndrăznețe.
+Unul a fost de 500 de milioane de dolari într-o tânără companie de inteligență artificială numită Anthropic.
+Altul a fost o participație în aplicația de tranzacționare Robinhood.
+546 de milioane de dolari, împrumutați de la Alameda.
+Apoi au fost banii care au mers direct la oamenii din vârf.
+Potrivit actelor din faliment,
+Alameda i-a împrumutat personal lui Bankman-Fried 1 miliard de dolari.
+Alte 2,3 miliarde au mers la o firmă controlată de el.
+543 de milioane, șefului său de inginerie, Nishad Singh.
+În Bahamas, unde avea sediul FTX,
+grupul a cheltuit peste 240 de milioane de dolari pe proprietăți.
+Doar un penthouse a costat 30 de milioane.
+Și peste 100 de milioane au mers în donații politice americane,
+trecute prin așa-zise împrumuturi.
+Anchetatorii n-au găsit niciun semn că ar fi fost rambursate.
+Apoi contracte de promovare și chiar un stadion.
+Nishad Singh a declarat că în toate au intrat bani ai clienților.
+Apoi, în primăvara lui 2022, piața crypto s-a prăbușit.
+Creditorii care îi dăduseră Alamedei miliarde i-au cerut înapoi.
+Toți deodată.
+Creditori crypto precum Genesis își cereau împrumuturile.
+Ellison a declarat că singurul mod de a-i plăti erau banii clienților FTX.
+Și că Bankman-Fried i-a spus să facă asta.
+Până în iunie, a spus ea, Alameda datora clienților FTX circa 9,9 miliarde de dolari.
+Când un creditor a cerut un bilanț,
+ea a pregătit șapte versiuni diferite.
+Cea trimisă făcea gaura mult mai greu de văzut.
+Potrivit anchetatorilor administratorului falimentului,
+în august 2022 conducerea știa că lipsesc peste 8 miliarde de dolari din banii clienților.
+În evidențele Alamedei,
+o parte din gaură stătea într-un cont trecut ca fiind al unui „prieten coreean”.
+Anchetatorii l-au numit fals.
+Arăta 8,9 miliarde de dolari.
+Au continuat. Încă trei luni.
+Pe 2 noiembrie, un site de știri a publicat bilanțul Alamedei.
+Miliarde din el erau în tokenul propriu al FTX.
+Patru zile mai târziu, Binance a anunțat că își vinde toate tokenurile.
+Clienții au fugit spre ieșire.
+Pe 8 noiembrie, Binance a acceptat să cumpere FTX.
+A doua zi, a renunțat.
+6 miliarde de dolari au plecat în trei zile.
+Apoi ușa s-a închis.
+Pe 11 noiembrie, FTX a intrat în faliment.
+Bankman-Fried a demisionat.
+Omul adus să facă ordine a fost John Ray,
+care făcuse aceeași treabă la Enron.
+A spus că nu văzuse niciodată un eșec atât de total al controalelor interne.
+În decembrie, Bankman-Fried a fost arestat în Bahamas
+și dus cu avionul la New York ca să fie judecat.
+Un an mai târziu, un juriu din New York l-a condamnat pe Bankman-Fried pentru toate cele șapte capete de acuzare.
+Judecătorul i-a dat 25 de ani.
+Și i-a ordonat confiscarea a 11 miliarde de dolari.
+Acum, a doua întrebare.
+Dacă 8 miliarde de dolari dispăruseră, cum au primit clienții peste 100% înapoi?
+Pentru că cea mai mare parte nu fusese arsă.
+Fusese cheltuită pe lucruri.
+Și multe dintre lucrurile acelea puteau fi vândute.
+Echipa lui Ray a urmărit fiecare participație, fiecare token, fiecare proprietate
+și pe oricine fusese plătit cu banii clienților.
+Acțiunile Anthropic au fost cele mai cunoscute.
+Cumpărate cu 500 de milioane de dolari.
+Vândute în 2024 pentru circa 1,3 miliarde de dolari.
+Dacă le-ar fi păstrat, azi ar valora de multe ori mai mult.
+Dar un faliment plătește datorii.
+Nu păstrează pariuri.
+Acțiunile Robinhood au fost confiscate de Departamentul de Justiție.
+În 2024, administratorul a spus că se așteaptă să aibă de împărțit între 14,5 și 16,3 miliarde de dolari.
+Mai mult decât datora.
+Cea mai mare parte a venit din vânzarea a ce cumpăraseră Alameda și FTX Ventures
+și din procese.
+Plățile au început în februarie 2025.
+Apoi a venit runda mare din mai și încă trei după ea.
+La sfârșitul lui 2026, cinci runde au plătit aproape 11 miliarde de dolari.
+Pe hârtie, clienții bursei principale sunt acum la 105%.
+Conturile mai mici, la 120%.
+Dar există o problemă.
+Clienții n-au fost plătiți înapoi în crypto.
+Au fost plătiți în dolari.
+Iar instanța a evaluat fiecare monedă la prețul din ziua falimentului FTX.
+Era aproape de fundul pieței.
+Un bitcoin a fost socotit 16.871 de dolari.
+Deci un client care avea un bitcoin a primit înapoi circa 17.700 de dolari.
+Sau circa 20.000 de dolari, la un cont mic.
+În timp ce facem acest video, un bitcoin valorează în jur de 50.000 de dolari.
+De peste două ori mai mult.
+Pe hârtie scrie peste 100%.
+Pentru cineva care avea bitcoin, e mai puțin de jumătate.
+Bankman-Fried a susținut mereu că banii au fost destui tot timpul.
+Că FTX avea lipsă de lichidități, nu era falit.
+Plățile, spun avocații lui, o dovedesc.
+Instanțele nu sunt de acord.
+Curtea de apel a spus că clienții au fost fraudați în momentul în care banii le-au fost luați fără acordul lor.
+Faptul că s-au întors mai târziu nu schimbă asta.
+În iunie 2026, a menținut condamnarea.
+Acum a cerut Curții Supreme să-i judece cazul.
+A cerut și o grațiere prezidențială.
+Casa Albă a spus că nu există planuri pentru așa ceva.
+Judecătorii urmează să discute cazul, cu ușile închise, pe 8 ianuarie 2027.
+Ceilalți și-au văzut în mare parte de viață.
+Gary Wang și Nishad Singh au cooperat și au scăpat de închisoare.
+Ryan Salame, care conducea afacerea FTX din Bahamas și n-a cooperat,
+a primit 7,5 ani.
+Caroline Ellison a stat circa 14 luni și a fost eliberată în ianuarie 2026.
+Iar plățile nu s-au terminat.
+Administratorul spune că vor mai urma.
+Deci unde s-au dus cele 8 miliarde de dolari?
+Într-o firmă de tranzacționare, o răscumpărare, un fond, niște acțiuni,
+un penthouse și un teanc de împrumuturi pentru oamenii din vârf.
+Mare parte au fost găsite și vândute.
+Dar pentru clienți, s-au întors ca ceva mai mic decât ce pierduseră.
+Acesta este Siphon Files.
+Fiecare afirmație din video are sursa în descriere.
