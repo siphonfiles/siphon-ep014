@@ -263,357 +263,357 @@ Ellison sagte aus, der einzige Weg, sie zu bezahlen, sei das Geld der FTX-Kunden
 Und Bankman-Fried habe ihr gesagt, das zu tun.
 
 67
-00:03:38,025 --> 00:03:43,057
+00:03:38,025 --> 00:03:43,471
 Bis Juni, sagte sie, schuldete Alameda den FTX-Kunden rund 9,9 Milliarden Dollar.
 
 68
-00:03:43,417 --> 00:03:45,552
+00:03:43,831 --> 00:03:45,966
 Als ein Kreditgeber eine Bilanz verlangte,
 
 69
-00:03:45,552 --> 00:03:47,483
+00:03:45,966 --> 00:03:47,897
 erstellte sie sieben verschiedene Versionen.
 
 70
-00:03:47,483 --> 00:03:50,024
+00:03:47,897 --> 00:03:50,438
 Die verschickte machte das Loch viel schwerer sichtbar.
 
 71
-00:03:50,384 --> 00:03:52,714
+00:03:50,798 --> 00:03:53,128
 Laut den Ermittlern der Insolvenzmasse
 
 72
-00:03:52,714 --> 00:03:57,955
+00:03:53,128 --> 00:03:58,369
 wussten die Manager im August 2022, dass mehr als 8 Milliarden Dollar Kundengeld fehlten.
 
 73
-00:03:58,315 --> 00:03:59,602
+00:03:58,729 --> 00:04:00,016
 In den Unterlagen von Alameda
 
 74
-00:03:59,602 --> 00:04:04,261
+00:04:00,016 --> 00:04:04,675
 lag ein Teil des Lochs auf einem Konto, das einem „koreanischen Freund“ zugeschrieben wurde.
 
 75
-00:04:04,261 --> 00:04:06,407
+00:04:04,675 --> 00:04:06,821
 Die Ermittler nannten es ein Scheinkonto.
 
 76
-00:04:06,407 --> 00:04:07,817
+00:04:06,821 --> 00:04:08,231
 Es zeigte 8,9 Milliarden Dollar.
 
 77
-00:04:08,177 --> 00:04:10,410
+00:04:08,591 --> 00:04:10,825
 Sie machten weiter. Noch drei Monate.
 
 78
-00:04:10,770 --> 00:04:14,761
+00:04:11,185 --> 00:04:15,176
 Am 2. November veröffentlichte eine Nachrichtenseite die Bilanz von Alameda.
 
 79
-00:04:14,761 --> 00:04:17,313
+00:04:15,176 --> 00:04:17,727
 Milliarden davon steckten im eigenen Token von FTX.
 
 80
-00:04:17,673 --> 00:04:21,339
+00:04:18,087 --> 00:04:21,754
 Vier Tage später kündigte Binance an, alle seine Token zu verkaufen.
 
 81
-00:04:21,339 --> 00:04:22,936
+00:04:21,754 --> 00:04:23,351
 Die Kunden rannten zum Ausgang.
 
 82
-00:04:23,296 --> 00:04:25,802
+00:04:23,711 --> 00:04:26,217
 Am 8. November willigte Binance ein, FTX zu kaufen.
 
 83
-00:04:25,802 --> 00:04:27,575
+00:04:26,217 --> 00:04:27,989
 Am Tag darauf zog es sich zurück.
 
 84
-00:04:27,935 --> 00:04:30,193
+00:04:28,349 --> 00:04:30,607
 6 Milliarden Dollar flossen in drei Tagen ab.
 
 85
-00:04:30,193 --> 00:04:31,774
+00:04:30,607 --> 00:04:32,188
 Dann ging die Tür zu.
 
 86
-00:04:32,134 --> 00:04:35,736
+00:04:32,548 --> 00:04:36,150
 Am 11. November meldete FTX Insolvenz an.
 
 87
-00:04:35,736 --> 00:04:37,756
+00:04:36,150 --> 00:04:38,170
 Bankman-Fried trat zurück.
 
 88
-00:04:38,116 --> 00:04:40,361
+00:04:38,530 --> 00:04:40,775
 Der Mann, der aufräumen sollte, war John Ray,
 
 89
-00:04:40,361 --> 00:04:42,402
+00:04:40,775 --> 00:04:42,816
 der dieselbe Aufgabe einst bei Enron übernommen hatte.
 
 90
-00:04:42,402 --> 00:04:46,075
+00:04:42,816 --> 00:04:46,489
 Er sagte, er habe noch nie ein so vollständiges Versagen der Unternehmenskontrollen gesehen.
 
 91
-00:04:46,435 --> 00:04:49,718
+00:04:46,849 --> 00:04:50,132
 Im Dezember wurde Bankman-Fried auf den Bahamas festgenommen
 
 92
-00:04:49,718 --> 00:04:51,987
+00:04:50,132 --> 00:04:52,401
 und nach New York geflogen, um sich der Anklage zu stellen.
 
 93
-00:04:52,347 --> 00:04:56,782
+00:04:52,761 --> 00:04:57,197
 Ein Jahr später sprach eine Jury in New York Bankman-Fried in allen sieben Punkten schuldig.
 
 94
-00:04:57,142 --> 00:04:59,261
+00:04:57,557 --> 00:04:59,675
 Der Richter verhängte 25 Jahre.
 
 95
-00:04:59,261 --> 00:05:02,212
+00:04:59,675 --> 00:05:02,626
 Und ordnete die Einziehung von 11 Milliarden Dollar an.
 
 96
-00:05:04,712 --> 00:05:06,532
+00:05:05,126 --> 00:05:06,946
 Nun die zweite Frage.
 
 97
-00:05:06,532 --> 00:05:10,981
+00:05:06,946 --> 00:05:11,395
 Wenn 8 Milliarden Dollar weg waren, wie bekamen Kunden mehr als 100 % zurück?
 
 98
-00:05:11,341 --> 00:05:12,969
+00:05:11,755 --> 00:05:13,383
 Weil das meiste nicht verbrannt war.
 
 99
-00:05:12,969 --> 00:05:14,350
+00:05:13,383 --> 00:05:14,764
 Es war für Dinge ausgegeben worden.
 
 100
-00:05:14,350 --> 00:05:16,274
+00:05:14,764 --> 00:05:16,688
 Und viele dieser Dinge ließen sich verkaufen.
 
 101
-00:05:16,634 --> 00:05:20,086
+00:05:17,048 --> 00:05:20,500
 Rays Team verfolgte jede Beteiligung, jeden Token, jede Immobilie
 
 102
-00:05:20,086 --> 00:05:22,770
+00:05:20,500 --> 00:05:23,184
 und jeden, der mit Kundengeld bezahlt worden war.
 
 103
-00:05:23,130 --> 00:05:25,883
+00:05:23,544 --> 00:05:26,297
 Die Anthropic-Anteile waren die bekanntesten.
 
 104
-00:05:25,883 --> 00:05:27,456
+00:05:26,297 --> 00:05:27,870
 Gekauft für 500 Millionen Dollar.
 
 105
-00:05:27,456 --> 00:05:30,734
+00:05:27,870 --> 00:05:31,148
 2024 von der Masse für rund 1,3 Milliarden Dollar verkauft.
 
 106
-00:05:31,094 --> 00:05:35,232
+00:05:31,508 --> 00:05:35,646
 Hätte die Masse sie behalten, wären sie heute ein Vielfaches wert.
 
 107
-00:05:35,232 --> 00:05:36,864
+00:05:35,646 --> 00:05:37,278
 Aber eine Insolvenz bezahlt Schulden.
 
 108
-00:05:36,864 --> 00:05:38,437
+00:05:37,278 --> 00:05:38,851
 Sie hält keine Wetten.
 
 109
-00:05:38,797 --> 00:05:41,552
+00:05:39,211 --> 00:05:41,966
 Die Robinhood-Aktien beschlagnahmte das Justizministerium.
 
 110
-00:05:41,912 --> 00:05:49,173
+00:05:42,326 --> 00:05:49,587
 2024 erklärte die Masse, sie erwarte zwischen 14,5 und 16,3 Milliarden Dollar zur Verteilung.
 
 111
-00:05:49,173 --> 00:05:50,642
+00:05:49,587 --> 00:05:51,056
 Mehr, als sie schuldete.
 
 112
-00:05:51,002 --> 00:05:54,889
+00:05:51,416 --> 00:05:55,303
 Das meiste kam aus dem Verkauf dessen, was Alameda und FTX Ventures gekauft hatten,
 
 113
-00:05:54,889 --> 00:05:55,888
+00:05:55,303 --> 00:05:56,302
 und aus Klagen.
 
 114
-00:05:56,248 --> 00:05:58,475
+00:05:56,662 --> 00:05:58,889
 Die Zahlungen begannen im Februar 2025.
 
 115
-00:05:58,475 --> 00:06:02,142
+00:05:58,889 --> 00:06:02,556
 Dann kam die große Runde im Mai und danach drei weitere.
 
 116
-00:06:02,502 --> 00:06:07,376
+00:06:02,916 --> 00:06:07,790
 Bis Ende 2026 haben fünf Runden fast 11 Milliarden Dollar ausgezahlt.
 
 117
-00:06:07,736 --> 00:06:12,815
+00:06:08,150 --> 00:06:13,230
 Auf dem Papier liegen die Kunden der Hauptbörse jetzt bei 105 %.
 
 118
-00:06:12,815 --> 00:06:15,132
+00:06:13,230 --> 00:06:15,547
 Kleinere Konten bei 120 %.
 
 119
-00:06:15,492 --> 00:06:16,572
+00:06:15,907 --> 00:06:16,986
 Aber es gibt einen Haken.
 
 120
-00:06:16,572 --> 00:06:18,623
+00:06:16,986 --> 00:06:19,037
 Die Kunden wurden nicht in Krypto zurückbezahlt.
 
 121
-00:06:18,623 --> 00:06:20,026
+00:06:19,037 --> 00:06:20,440
 Sie wurden in Dollar bezahlt.
 
 122
-00:06:20,386 --> 00:06:24,105
+00:06:20,800 --> 00:06:24,771
 Und das Gericht bewertete jede Münze zum Preis am Tag der FTX-Pleite.
 
 123
-00:06:24,105 --> 00:06:26,266
+00:06:24,771 --> 00:06:27,078
 Das war nahe dem Tiefpunkt des Marktes.
 
 124
-00:06:26,626 --> 00:06:31,045
+00:06:27,438 --> 00:06:31,858
 Ein Bitcoin wurde mit 16.871 Dollar angesetzt.
 
 125
-00:06:31,405 --> 00:06:36,067
+00:06:32,218 --> 00:06:36,879
 Ein Kunde mit einem Bitcoin bekam also rund 17.700 Dollar zurück.
 
 126
-00:06:36,067 --> 00:06:39,093
+00:06:36,879 --> 00:06:39,905
 Oder rund 20.000 Dollar bei einem kleinen Konto.
 
 127
-00:06:39,453 --> 00:06:42,725
+00:06:40,265 --> 00:06:43,537
 Während wir dieses Video machen, ist ein Bitcoin rund 50.000 Dollar wert.
 
 128
-00:06:42,725 --> 00:06:43,930
+00:06:43,537 --> 00:06:44,742
 Mehr als doppelt so viel.
 
 129
-00:06:44,290 --> 00:06:45,937
+00:06:45,102 --> 00:06:46,749
 Auf dem Papier steht über 100 %.
 
 130
-00:06:45,937 --> 00:06:49,232
+00:06:46,749 --> 00:06:50,044
 Für jemanden, der Bitcoin hielt, ist es weniger als die Hälfte.
 
 131
-00:06:51,732 --> 00:06:55,485
+00:06:52,544 --> 00:06:56,297
 Bankman-Fried hat stets argumentiert, es sei immer genug Geld da gewesen.
 
 132
-00:06:55,485 --> 00:06:57,523
+00:06:56,297 --> 00:06:58,335
 FTX habe nur Liquidität gefehlt, pleite sei es nicht gewesen.
 
 133
-00:06:57,883 --> 00:07:00,481
+00:06:58,695 --> 00:07:01,293
 Die Rückzahlungen, sagen seine Anwälte, beweisen das.
 
 134
-00:07:00,841 --> 00:07:01,933
+00:07:01,653 --> 00:07:02,745
 Die Gerichte sehen das anders.
 
 135
-00:07:01,933 --> 00:07:07,558
+00:07:02,745 --> 00:07:08,370
 Das Berufungsgericht sagte, die Kunden seien in dem Moment betrogen worden, als ihr Geld ohne ihre Zustimmung genommen wurde.
 
 136
-00:07:07,558 --> 00:07:10,125
+00:07:08,370 --> 00:07:10,937
 Dass es später zurückkam, ändert daran nichts.
 
 137
-00:07:10,485 --> 00:07:13,112
+00:07:11,297 --> 00:07:13,924
 Im Juni 2026 bestätigte es seine Verurteilung.
 
 138
-00:07:13,112 --> 00:07:16,615
+00:07:13,924 --> 00:07:17,427
 Nun hat er den Supreme Court gebeten, seinen Fall anzuhören.
 
 139
-00:07:16,975 --> 00:07:19,319
+00:07:17,787 --> 00:07:20,131
 Er hat auch um eine Begnadigung durch den Präsidenten gebeten.
 
 140
-00:07:19,319 --> 00:07:22,090
+00:07:20,131 --> 00:07:22,902
 Das Weiße Haus sagte, dafür gebe es keine Pläne.
 
 141
-00:07:22,450 --> 00:07:27,092
+00:07:23,262 --> 00:07:27,904
 Die Richter wollen am 8. Januar 2027 hinter verschlossenen Türen darüber beraten.
 
 142
-00:07:27,452 --> 00:07:29,307
+00:07:28,264 --> 00:07:30,119
 Die anderen haben größtenteils weitergemacht.
 
 143
-00:07:29,307 --> 00:07:32,902
+00:07:30,119 --> 00:07:33,714
 Gary Wang und Nishad Singh kooperierten und blieben ohne Haft.
 
 144
-00:07:33,262 --> 00:07:38,617
+00:07:34,074 --> 00:07:39,429
 Ryan Salame, der das FTX-Geschäft auf den Bahamas leitete und nicht kooperierte,
 
 145
-00:07:38,617 --> 00:07:39,644
+00:07:39,429 --> 00:07:40,456
 bekam 7,5 Jahre.
 
 146
-00:07:40,004 --> 00:07:45,272
+00:07:40,816 --> 00:07:46,084
 Caroline Ellison saß rund 14 Monate und kam im Januar 2026 frei.
 
 147
-00:07:45,632 --> 00:07:47,150
+00:07:46,444 --> 00:07:47,962
 Und die Zahlungen sind nicht vorbei.
 
 148
-00:07:47,150 --> 00:07:48,899
+00:07:47,962 --> 00:07:49,711
 Der Trust sagt, es kommen noch weitere.
 
 149
-00:07:52,799 --> 00:07:54,381
+00:07:53,611 --> 00:07:55,193
 Wohin also sind die 8 Milliarden Dollar gegangen?
 
 150
-00:07:54,741 --> 00:07:57,706
+00:07:55,553 --> 00:07:58,518
 In eine Handelsfirma, einen Rückkauf, einen Fonds, Aktien,
 
 151
-00:07:57,706 --> 00:08:01,429
+00:07:58,518 --> 00:08:02,241
 ein Penthouse und einen Stapel Kredite für die Leute an der Spitze.
 
 152
-00:08:01,789 --> 00:08:03,329
+00:08:02,601 --> 00:08:04,141
 Vieles davon wurde gefunden und verkauft.
 
 153
-00:08:03,329 --> 00:08:07,153
+00:08:04,141 --> 00:08:07,966
 Aber für die Kunden kam es kleiner zurück, als sie verloren hatten.
 
 154
-00:08:07,513 --> 00:08:08,646
+00:08:08,326 --> 00:08:09,458
 Das ist Siphon Files.
 
 155
-00:08:08,646 --> 00:08:11,666
+00:08:09,458 --> 00:08:12,478
 Jede Aussage in diesem Video ist in der Beschreibung belegt.

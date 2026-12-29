@@ -263,357 +263,357 @@ Ellison, onlara ödeme yapmanın tek yolunun FTX müşterilerinin parası olduğ
 Ve bunu yapmasını Bankman-Fried'in söylediğini.
 
 67
-00:03:38,025 --> 00:03:43,057
+00:03:38,025 --> 00:03:43,471
 Haziran itibarıyla, dedi, Alameda FTX müşterilerine yaklaşık 9,9 milyar dolar borçluydu.
 
 68
-00:03:43,417 --> 00:03:45,552
+00:03:43,831 --> 00:03:45,966
 Bir alacaklı bilanço istediğinde,
 
 69
-00:03:45,552 --> 00:03:47,483
+00:03:45,966 --> 00:03:47,897
 yedi farklı versiyon hazırladı.
 
 70
-00:03:47,483 --> 00:03:50,024
+00:03:47,897 --> 00:03:50,438
 Gönderilen versiyon deliği görmeyi çok daha zorlaştırıyordu.
 
 71
-00:03:50,384 --> 00:03:52,714
+00:03:50,798 --> 00:03:53,128
 İflas masası soruşturmacılarına göre
 
 72
-00:03:52,714 --> 00:03:57,955
+00:03:53,128 --> 00:03:58,369
 Ağustos 2022'de yöneticiler 8 milyar dolardan fazla müşteri parasının eksik olduğunu biliyordu.
 
 73
-00:03:58,315 --> 00:03:59,602
+00:03:58,729 --> 00:04:00,016
 Alameda'nın kayıtlarında
 
 74
-00:03:59,602 --> 00:04:04,261
+00:04:00,016 --> 00:04:04,675
 deliğin bir kısmı bir “Koreli arkadaşa” ait gösterilen bir hesapta duruyordu.
 
 75
-00:04:04,261 --> 00:04:06,407
+00:04:04,675 --> 00:04:06,821
 Soruşturmacılar bunu sahte olarak nitelendirdi.
 
 76
-00:04:06,407 --> 00:04:07,817
+00:04:06,821 --> 00:04:08,231
 Hesapta 8,9 milyar dolar görünüyordu.
 
 77
-00:04:08,177 --> 00:04:10,410
+00:04:08,591 --> 00:04:10,825
 Devam ettiler. Üç ay daha.
 
 78
-00:04:10,770 --> 00:04:14,761
+00:04:11,185 --> 00:04:15,176
 2 Kasım'da bir haber sitesi Alameda'nın bilançosunu yayımladı.
 
 79
-00:04:14,761 --> 00:04:17,313
+00:04:15,176 --> 00:04:17,727
 Milyarlarcası FTX'in kendi tokenındaydı.
 
 80
-00:04:17,673 --> 00:04:21,339
+00:04:18,087 --> 00:04:21,754
 Dört gün sonra Binance tüm tokenlarını satacağını açıkladı.
 
 81
-00:04:21,339 --> 00:04:22,936
+00:04:21,754 --> 00:04:23,351
 Müşteriler çıkışa koştu.
 
 82
-00:04:23,296 --> 00:04:25,802
+00:04:23,711 --> 00:04:26,217
 8 Kasım'da Binance FTX'i satın almayı kabul etti.
 
 83
-00:04:25,802 --> 00:04:27,575
+00:04:26,217 --> 00:04:27,989
 Ertesi gün vazgeçti.
 
 84
-00:04:27,935 --> 00:04:30,193
+00:04:28,349 --> 00:04:30,607
 Üç günde 6 milyar dolar çıktı.
 
 85
-00:04:30,193 --> 00:04:31,774
+00:04:30,607 --> 00:04:32,188
 Sonra kapı kapandı.
 
 86
-00:04:32,134 --> 00:04:35,736
+00:04:32,548 --> 00:04:36,150
 11 Kasım'da FTX iflas başvurusu yaptı.
 
 87
-00:04:35,736 --> 00:04:37,756
+00:04:36,150 --> 00:04:38,170
 Bankman-Fried istifa etti.
 
 88
-00:04:38,116 --> 00:04:40,361
+00:04:38,530 --> 00:04:40,775
 Ortalığı toparlamak için getirilen kişi John Ray'di,
 
 89
-00:04:40,361 --> 00:04:42,402
+00:04:40,775 --> 00:04:42,816
 bir zamanlar aynı işi Enron'da yapmıştı.
 
 90
-00:04:42,402 --> 00:04:46,075
+00:04:42,816 --> 00:04:46,489
 Kurumsal denetimlerin bu kadar tamamen çöktüğünü hiç görmediğini söyledi.
 
 91
-00:04:46,435 --> 00:04:49,718
+00:04:46,849 --> 00:04:50,132
 Aralık'ta Bankman-Fried Bahamalar'da tutuklandı
 
 92
-00:04:49,718 --> 00:04:51,987
+00:04:50,132 --> 00:04:52,401
 ve suçlamalarla yüzleşmek üzere uçakla New York'a götürüldü.
 
 93
-00:04:52,347 --> 00:04:56,782
+00:04:52,761 --> 00:04:57,197
 Bir yıl sonra New York'ta bir jüri Bankman-Fried'i yedi suçlamanın hepsinden suçlu buldu.
 
 94
-00:04:57,142 --> 00:04:59,261
+00:04:57,557 --> 00:04:59,675
 Hâkim ona 25 yıl verdi.
 
 95
-00:04:59,261 --> 00:05:02,212
+00:04:59,675 --> 00:05:02,626
 Ve 11 milyar dolara el konulmasına hükmetti.
 
 96
-00:05:04,712 --> 00:05:06,532
+00:05:05,126 --> 00:05:06,946
 Şimdi ikinci soru.
 
 97
-00:05:06,532 --> 00:05:10,981
+00:05:06,946 --> 00:05:11,395
 8 milyar dolar yok olduysa, müşteriler nasıl yüzde 100'den fazlasını geri aldı?
 
 98
-00:05:11,341 --> 00:05:12,969
+00:05:11,755 --> 00:05:13,383
 Çünkü çoğu yakılmamıştı.
 
 99
-00:05:12,969 --> 00:05:14,350
+00:05:13,383 --> 00:05:14,764
 Bir şeylere harcanmıştı.
 
 100
-00:05:14,350 --> 00:05:16,274
+00:05:14,764 --> 00:05:16,688
 Ve o şeylerin çoğu satılabilirdi.
 
 101
-00:05:16,634 --> 00:05:20,086
+00:05:17,048 --> 00:05:20,500
 Ray'in ekibi her hissenin, her tokenın, her mülkün
 
 102
-00:05:20,086 --> 00:05:22,770
+00:05:20,500 --> 00:05:23,184
 ve müşteri parasıyla ödeme almış herkesin peşine düştü.
 
 103
-00:05:23,130 --> 00:05:25,883
+00:05:23,544 --> 00:05:26,297
 En ünlüsü Anthropic hisseleriydi.
 
 104
-00:05:25,883 --> 00:05:27,456
+00:05:26,297 --> 00:05:27,870
 500 milyon dolara alınmıştı.
 
 105
-00:05:27,456 --> 00:05:30,734
+00:05:27,870 --> 00:05:31,148
 İflas masası tarafından 2024'te yaklaşık 1,3 milyar dolara satıldı.
 
 106
-00:05:31,094 --> 00:05:35,232
+00:05:31,508 --> 00:05:35,646
 Elde tutulsaydı, bugün kat kat değerli olurdu.
 
 107
-00:05:35,232 --> 00:05:36,864
+00:05:35,646 --> 00:05:37,278
 Ama iflas borç öder.
 
 108
-00:05:36,864 --> 00:05:38,437
+00:05:37,278 --> 00:05:38,851
 Bahis tutmaz.
 
 109
-00:05:38,797 --> 00:05:41,552
+00:05:39,211 --> 00:05:41,966
 Robinhood hisselerine Adalet Bakanlığı el koydu.
 
 110
-00:05:41,912 --> 00:05:49,173
+00:05:42,326 --> 00:05:49,587
 2024'te iflas masası dağıtacak 14,5 ile 16,3 milyar dolar arasında para beklediğini söyledi.
 
 111
-00:05:49,173 --> 00:05:50,642
+00:05:49,587 --> 00:05:51,056
 Borçlu olduğundan fazla.
 
 112
-00:05:51,002 --> 00:05:54,889
+00:05:51,416 --> 00:05:55,303
 Çoğu, Alameda ve FTX Ventures'ın satın aldıklarının satışından
 
 113
-00:05:54,889 --> 00:05:55,888
+00:05:55,303 --> 00:05:56,302
 ve davalardan geldi.
 
 114
-00:05:56,248 --> 00:05:58,475
+00:05:56,662 --> 00:05:58,889
 Ödemeler Şubat 2025'te başladı.
 
 115
-00:05:58,475 --> 00:06:02,142
+00:05:58,889 --> 00:06:02,556
 Sonra Mayıs'taki büyük tur ve ardından üç tur daha geldi.
 
 116
-00:06:02,502 --> 00:06:07,376
+00:06:02,916 --> 00:06:07,790
 2026 sonu itibarıyla beş tur yaklaşık 11 milyar dolar ödedi.
 
 117
-00:06:07,736 --> 00:06:12,815
+00:06:08,150 --> 00:06:13,230
 Kâğıt üzerinde ana borsanın müşterileri şimdi yüzde 105'te.
 
 118
-00:06:12,815 --> 00:06:15,132
+00:06:13,230 --> 00:06:15,547
 Küçük hesaplar yüzde 120'de.
 
 119
-00:06:15,492 --> 00:06:16,572
+00:06:15,907 --> 00:06:16,986
 Ama bir püf noktası var.
 
 120
-00:06:16,572 --> 00:06:18,623
+00:06:16,986 --> 00:06:19,037
 Müşterilere kripto olarak ödeme yapılmadı.
 
 121
-00:06:18,623 --> 00:06:20,026
+00:06:19,037 --> 00:06:20,440
 Dolarla ödendi.
 
 122
-00:06:20,386 --> 00:06:24,105
+00:06:20,800 --> 00:06:24,771
 Ve mahkeme her coini FTX'in iflas ettiği günkü fiyatından değerlendirdi.
 
 123
-00:06:24,105 --> 00:06:26,266
+00:06:24,771 --> 00:06:27,078
 Bu, piyasanın dibine yakındı.
 
 124
-00:06:26,626 --> 00:06:31,045
+00:06:27,438 --> 00:06:31,858
 Bir bitcoin 16.871 dolar sayıldı.
 
 125
-00:06:31,405 --> 00:06:36,067
+00:06:32,218 --> 00:06:36,879
 Yani bir bitcoini olan müşteri yaklaşık 17.700 dolar geri aldı.
 
 126
-00:06:36,067 --> 00:06:39,093
+00:06:36,879 --> 00:06:39,905
 Ya da küçük bir hesapta yaklaşık 20.000 dolar.
 
 127
-00:06:39,453 --> 00:06:42,725
+00:06:40,265 --> 00:06:43,537
 Bu videoyu hazırlarken bir bitcoin 50.000 dolar civarında.
 
 128
-00:06:42,725 --> 00:06:43,930
+00:06:43,537 --> 00:06:44,742
 İki katından fazla.
 
 129
-00:06:44,290 --> 00:06:45,937
+00:06:45,102 --> 00:06:46,749
 Kâğıt yüzde 100'ün üzerinde diyor.
 
 130
-00:06:45,937 --> 00:06:49,232
+00:06:46,749 --> 00:06:50,044
 Bitcoin tutan biri için yarıdan az.
 
 131
-00:06:51,732 --> 00:06:55,485
+00:06:52,544 --> 00:06:56,297
 Bankman-Fried her zaman paranın baştan beri yeterli olduğunu savundu.
 
 132
-00:06:55,485 --> 00:06:57,523
+00:06:56,297 --> 00:06:58,335
 FTX'in iflas etmediğini, sadece nakit sıkıntısı çektiğini.
 
 133
-00:06:57,883 --> 00:07:00,481
+00:06:58,695 --> 00:07:01,293
 Avukatlarına göre geri ödemeler bunu kanıtlıyor.
 
 134
-00:07:00,841 --> 00:07:01,933
+00:07:01,653 --> 00:07:02,745
 Mahkemeler aynı fikirde değil.
 
 135
-00:07:01,933 --> 00:07:07,558
+00:07:02,745 --> 00:07:08,370
 İstinaf mahkemesi, müşterilerin paraları rızaları olmadan alındığı anda dolandırıldığını söyledi.
 
 136
-00:07:07,558 --> 00:07:10,125
+00:07:08,370 --> 00:07:10,937
 Paranın sonradan geri dönmesi bunu değiştirmiyor.
 
 137
-00:07:10,485 --> 00:07:13,112
+00:07:11,297 --> 00:07:13,924
 Haziran 2026'da mahkûmiyetini onadı.
 
 138
-00:07:13,112 --> 00:07:16,615
+00:07:13,924 --> 00:07:17,427
 Şimdi Yüksek Mahkeme'den davasını görmesini istedi.
 
 139
-00:07:16,975 --> 00:07:19,319
+00:07:17,787 --> 00:07:20,131
 Bir cumhurbaşkanlığı affı da talep etti.
 
 140
-00:07:19,319 --> 00:07:22,090
+00:07:20,131 --> 00:07:22,902
 Beyaz Saray böyle bir plan olmadığını söyledi.
 
 141
-00:07:22,450 --> 00:07:27,092
+00:07:23,262 --> 00:07:27,904
 Yargıçların konuyu 8 Ocak 2027'de kapalı kapılar ardında görüşmesi bekleniyor.
 
 142
-00:07:27,452 --> 00:07:29,307
+00:07:28,264 --> 00:07:30,119
 Diğerleri büyük ölçüde hayatlarına devam etti.
 
 143
-00:07:29,307 --> 00:07:32,902
+00:07:30,119 --> 00:07:33,714
 Gary Wang ve Nishad Singh iş birliği yaptı ve hapisten kurtuldu.
 
 144
-00:07:33,262 --> 00:07:38,617
+00:07:34,074 --> 00:07:39,429
 FTX'in Bahamalar'daki işini yöneten ve iş birliği yapmayan Ryan Salame
 
 145
-00:07:38,617 --> 00:07:39,644
+00:07:39,429 --> 00:07:40,456
 7,5 yıl aldı.
 
 146
-00:07:40,004 --> 00:07:45,272
+00:07:40,816 --> 00:07:46,084
 Caroline Ellison yaklaşık 14 ay yattı ve Ocak 2026'da serbest kaldı.
 
 147
-00:07:45,632 --> 00:07:47,150
+00:07:46,444 --> 00:07:47,962
 Ve ödemeler bitmedi.
 
 148
-00:07:47,150 --> 00:07:48,899
+00:07:47,962 --> 00:07:49,711
 Vakıf daha fazlasının geleceğini söylüyor.
 
 149
-00:07:52,799 --> 00:07:54,381
+00:07:53,611 --> 00:07:55,193
 Peki 8 milyar dolar nereye gitti?
 
 150
-00:07:54,741 --> 00:07:57,706
+00:07:55,553 --> 00:07:58,518
 Bir alım satım şirketine, bir hisse geri alımına, bir fona, hisselere,
 
 151
-00:07:57,706 --> 00:08:01,429
+00:07:58,518 --> 00:08:02,241
 bir çatı katına ve tepedekilere bir yığın krediye.
 
 152
-00:08:01,789 --> 00:08:03,329
+00:08:02,601 --> 00:08:04,141
 Çoğu bulundu ve satıldı.
 
 153
-00:08:03,329 --> 00:08:07,153
+00:08:04,141 --> 00:08:07,966
 Ama müşteriler için kaybettiklerinden daha küçük olarak geri döndü.
 
 154
-00:08:07,513 --> 00:08:08,646
+00:08:08,326 --> 00:08:09,458
 Burası Siphon Files.
 
 155
-00:08:08,646 --> 00:08:11,666
+00:08:09,458 --> 00:08:12,478
 Bu videodaki her iddianın kaynağı açıklamada.

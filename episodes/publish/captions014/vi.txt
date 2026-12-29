@@ -1,0 +1,155 @@
+Ngày 8 tháng 11 năm 2022, người đứng đầu một trong những sàn tiền mã hóa lớn nhất thế giới gửi cho nhân viên một tin nhắn ngắn.
+Trong 72 giờ qua, ông viết, khách hàng đã rút khoảng 6 tỷ đô la.
+Những người còn lại không bao giờ có cơ hội.
+Việc rút tiền bị dừng.
+Ba ngày sau, FTX phá sản.
+Khách hàng của sàn chính bị thiếu khoảng 8,7 tỷ đô la.
+Đây là điều lạ.
+Ngày nay, phần lớn những khách hàng đó đã được trả lại hơn 100%.
+Vậy mà nhiều người vẫn nói họ đã mất phần lớn những gì mình có.
+Vậy 8 tỷ thực sự đã đi đâu?
+Và số tiền quay về đến từ đâu?
+FTX do Sam Bankman-Fried điều hành.
+Ông cũng sở hữu một công ty giao dịch tên là Alameda Research.
+Trước công chúng, ông nói hai bên được tách biệt.
+Alameda chỉ là một khách hàng như bao khách hàng khác.
+Trong mã nguồn thì không.
+Đồng sáng lập Gary Wang sau đó khai rằng vào năm 2019,
+Bankman-Fried đã yêu cầu một thiết lập đặc biệt.
+Nó có tên “allow negative”.
+Nghĩa là Alameda vẫn có thể rút tiền ngay cả khi số dư dưới mức 0.
+Các nhà giao dịch lớn khác có hạn mức tín dụng vài triệu đô.
+Hạn mức của Alameda, theo lời khai của Wang, được nâng dần lên khoảng 65 tỷ đô la.
+Và tiền đứng sau hạn mức đó thuộc về khách hàng của FTX.
+Tiền của khách hàng nhiều khi còn không đến được FTX.
+Trong nhiều năm, tiền gửi được chuyển vào các tài khoản ngân hàng do Alameda kiểm soát.
+Một trong số đó thuộc về một công ty tên là North Dimension.
+Đến cuối năm 2021, tài khoản này đã nhận ít nhất 1 tỷ đô la tiền gửi của khách hàng.
+Hãy hình dung đơn giản.
+Bạn gửi 1.000 đô la để mua bitcoin.
+Màn hình cho thấy tiền, và đồng coin.
+Nhưng bản thân số tiền đã ở nơi khác.
+Đang làm việc cho một công ty giao dịch mà bạn không hề chọn.
+Chừng nào chỉ có vài khách hàng đòi tiền cùng một lúc,
+không ai thấy lỗ hổng.
+Vậy Alameda đã làm gì với số tiền đó?
+Tại phiên tòa, những người thân cận nhất với Bankman-Fried đã trình bày.
+Năm 2021, ông muốn đưa sàn đối thủ Binance ra khỏi danh sách cổ đông.
+Cái giá là khoảng 2,1 tỷ đô la.
+Caroline Ellison, người điều hành Alameda,
+khai rằng tiền vay từ FTX đã góp phần chi trả.
+Rồi đến các khoản đặt cược đầu tư mạo hiểm.
+Tháng 1 năm 2022, ông công bố một quỹ 2 tỷ đô la, FTX Ventures.
+Theo Ellison, số tiền đó cũng đến từ Alameda.
+Có những khoản cược táo bạo.
+Một khoản là 500 triệu đô la vào một công ty trí tuệ nhân tạo non trẻ tên là Anthropic.
+Một khoản khác là cổ phần trong ứng dụng giao dịch Robinhood.
+546 triệu đô la, vay từ Alameda.
+Rồi còn tiền đi thẳng tới những người đứng đầu.
+Theo hồ sơ phá sản,
+Alameda cho riêng Bankman-Fried vay 1 tỷ đô la.
+Thêm 2,3 tỷ chảy vào một công ty do ông kiểm soát.
+543 triệu cho trưởng bộ phận kỹ thuật Nishad Singh.
+Ở Bahamas, nơi FTX đặt trụ sở,
+tập đoàn chi hơn 240 triệu đô la cho bất động sản.
+Riêng một căn penthouse đã tốn 30 triệu.
+Và hơn 100 triệu được đổ vào các khoản quyên góp chính trị ở Mỹ,
+thông qua cái gọi là các khoản vay.
+Các điều tra viên không tìm thấy dấu hiệu chúng từng được trả.
+Rồi các hợp đồng quảng bá, và cả một sân vận động.
+Nishad Singh khai rằng tiền của khách hàng đã đổ vào tất cả những thứ đó.
+Sau đó, vào mùa xuân năm 2022, thị trường tiền mã hóa sụp đổ.
+Các chủ nợ đã cho Alameda vay hàng tỷ đô muốn lấy lại.
+Tất cả cùng một lúc.
+Các bên cho vay tiền mã hóa như Genesis đòi thu hồi khoản vay.
+Ellison khai rằng cách duy nhất để trả họ là dùng tiền của khách hàng FTX.
+Và rằng Bankman-Fried bảo bà làm vậy.
+Đến tháng 6, bà nói, Alameda nợ khách hàng FTX khoảng 9,9 tỷ đô la.
+Khi một chủ nợ yêu cầu bảng cân đối kế toán,
+bà đã chuẩn bị bảy phiên bản khác nhau.
+Phiên bản được gửi đi khiến lỗ hổng khó thấy hơn nhiều.
+Theo các điều tra viên của khối tài sản phá sản,
+đến tháng 8 năm 2022, ban lãnh đạo biết hơn 8 tỷ đô la tiền của khách hàng đã mất.
+Trong sổ sách của Alameda,
+một phần lỗ hổng nằm trong một tài khoản được ghi là của một “người bạn Hàn Quốc”.
+Các điều tra viên gọi đó là tài khoản giả.
+Nó hiển thị 8,9 tỷ đô la.
+Họ vẫn tiếp tục. Thêm ba tháng nữa.
+Ngày 2 tháng 11, một trang tin tức công bố bảng cân đối của Alameda.
+Hàng tỷ trong đó nằm ở chính token của FTX.
+Bốn ngày sau, Binance tuyên bố sẽ bán toàn bộ token của mình.
+Khách hàng đổ xô ra cửa.
+Ngày 8 tháng 11, Binance đồng ý mua FTX.
+Ngày hôm sau, Binance rút lui.
+6 tỷ đô la đã rời đi trong ba ngày.
+Rồi cánh cửa đóng lại.
+Ngày 11 tháng 11, FTX nộp đơn phá sản.
+Bankman-Fried từ chức.
+Người được đưa vào dọn dẹp là John Ray,
+người từng làm công việc tương tự ở Enron.
+Ông nói chưa bao giờ thấy sự thất bại hoàn toàn đến vậy của các cơ chế kiểm soát doanh nghiệp.
+Tháng 12, Bankman-Fried bị bắt ở Bahamas
+và được đưa bằng máy bay tới New York để đối mặt với cáo buộc.
+Một năm sau, bồi thẩm đoàn ở New York kết tội Bankman-Fried cả bảy tội danh.
+Thẩm phán tuyên án 25 năm.
+Và ra lệnh tịch thu 11 tỷ đô la.
+Giờ là câu hỏi thứ hai.
+Nếu 8 tỷ đô la đã mất, làm sao khách hàng nhận lại hơn 100%?
+Vì phần lớn không bị đốt mất.
+Nó đã được chi vào nhiều thứ.
+Và nhiều thứ trong số đó có thể bán được.
+Đội của Ray truy tìm từng phần cổ phần, từng token, từng bất động sản
+và bất kỳ ai đã được trả bằng tiền của khách hàng.
+Cổ phần Anthropic là nổi tiếng nhất.
+Mua với giá 500 triệu đô la.
+Được khối tài sản phá sản bán năm 2024 với giá khoảng 1,3 tỷ đô la.
+Nếu giữ lại, ngày nay chúng sẽ đáng giá gấp nhiều lần.
+Nhưng phá sản là để trả nợ.
+Không phải để giữ các khoản cược.
+Cổ phiếu Robinhood bị Bộ Tư pháp thu giữ.
+Năm 2024, khối tài sản phá sản cho biết dự kiến có từ 14,5 đến 16,3 tỷ đô la để chia.
+Nhiều hơn số nợ.
+Phần lớn đến từ việc bán những gì Alameda và FTX Ventures đã mua
+và từ các vụ kiện.
+Các khoản thanh toán bắt đầu vào tháng 2 năm 2025.
+Rồi đến đợt lớn vào tháng 5, và thêm ba đợt sau đó.
+Đến cuối năm 2026, năm đợt đã trả gần 11 tỷ đô la.
+Trên giấy, khách hàng của sàn chính giờ đã nhận 105%.
+Các tài khoản nhỏ, 120%.
+Nhưng có một vấn đề.
+Khách hàng không được trả lại bằng tiền mã hóa.
+Họ được trả bằng đô la.
+Và tòa định giá mỗi đồng coin theo giá vào ngày FTX phá sản.
+Đó là gần đáy thị trường.
+Một bitcoin được tính là 16.871 đô la.
+Vậy một khách hàng có một bitcoin nhận lại khoảng 17.700 đô la.
+Hoặc khoảng 20.000 đô la, với tài khoản nhỏ.
+Khi chúng tôi làm video này, một bitcoin trị giá khoảng 50.000 đô la.
+Gấp hơn hai lần.
+Trên giấy là hơn 100%.
+Với người giữ bitcoin, đó là chưa tới một nửa.
+Bankman-Fried luôn lập luận rằng tiền lúc nào cũng đủ.
+Rằng FTX chỉ thiếu tiền mặt, chứ không phá sản.
+Các luật sư của ông nói các khoản hoàn trả đã chứng minh điều đó.
+Các tòa án không đồng ý.
+Tòa phúc thẩm cho rằng khách hàng đã bị lừa ngay khi tiền của họ bị lấy đi mà không có sự đồng ý.
+Việc tiền quay lại sau đó không thay đổi điều đó.
+Tháng 6 năm 2026, tòa giữ nguyên bản án.
+Giờ ông đã đề nghị Tòa án Tối cao xem xét vụ án.
+Ông cũng xin ân xá tổng thống.
+Nhà Trắng cho biết không có kế hoạch nào như vậy.
+Các thẩm phán dự kiến thảo luận kín vào ngày 8 tháng 1 năm 2027.
+Những người khác phần lớn đã bước tiếp.
+Gary Wang và Nishad Singh hợp tác và thoát án tù.
+Ryan Salame, người điều hành mảng kinh doanh của FTX ở Bahamas và không hợp tác,
+lĩnh 7,5 năm.
+Caroline Ellison thụ án khoảng 14 tháng và được tự do vào tháng 1 năm 2026.
+Và các khoản thanh toán vẫn chưa kết thúc.
+Quỹ tín thác nói sẽ còn nữa.
+Vậy 8 tỷ đô la đã đi đâu?
+Vào một công ty giao dịch, một thương vụ mua lại, một quỹ, cổ phiếu,
+một căn penthouse, và một chồng khoản vay cho những người đứng đầu.
+Phần lớn đã được tìm thấy, và bán đi.
+Nhưng với khách hàng, thứ quay về nhỏ hơn những gì họ đã mất.
+Đây là Siphon Files.
+Mọi khẳng định trong video này đều có nguồn trong phần mô tả.
