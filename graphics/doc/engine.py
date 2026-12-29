@@ -199,6 +199,21 @@ elif THEME == "ep013":
     SERIF = os.environ.get("SIPHON_SERIF", "Lora")
 
 
+# SIPHON_THEME=ep014 (FTX, "the back door"): deep sea-black background, cold teal accent (exchange screens),
+# paper white for figures, red only for the hole; backdrop: a faint order book on the right whose bars drain down
+# toward a narrow door of light, plus a slow ledger rule. Inter / JetBrains Mono / Noto Serif.
+elif THEME == "ep014":
+    BG = (0x0B / 255, 0x11 / 255, 0x14 / 255)
+    AMBER = (0x3F / 255, 0xC8 / 255, 0xC0 / 255)
+    INK = (0xEC / 255, 0xF1 / 255, 0xF0 / 255)
+    GREY = (0x8A / 255, 0x97 / 255, 0x98 / 255)
+    DIM = (0x18 / 255, 0x22 / 255, 0x26 / 255)
+    RED = (0xE5 / 255, 0x48 / 255, 0x4D / 255)
+    HEAD = os.environ.get("SIPHON_HEAD", "Inter")
+    MONO = os.environ.get("SIPHON_MONO", "JetBrains Mono")
+    SERIF = os.environ.get("SIPHON_SERIF", "Noto Serif")
+
+
 # --- easing ------------------------------------------------------------------
 def clamp(x, a=0.0, b=1.0):
     return max(a, min(b, x))
@@ -799,6 +814,31 @@ def backdrop_statements(ctx, t):
     ctx.restore()
 
 
+def backdrop_orderbook(ctx, t):
+    """ep014 backdrop: a faint order book on the right; its bars slowly drain toward a thin vertical door of light."""
+    import random as _r
+    ctx.save()
+    rnd = _r.Random(14)
+    widths = [rnd.uniform(0.25, 1.0) for _ in range(60)]
+    off = (t * 6.0) % 30
+    for j in range(H // 30 + 2):
+        y = 120 + j * 30 - off
+        if y < 120 or y > H - 120:
+            continue
+        w0 = widths[(j + int(t * 6.0 // 30)) % len(widths)]
+        drain = 0.55 + 0.45 * math.cos(t * 0.21 + j * 0.37)
+        ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.045)
+        ctx.rectangle(W - 140 - 360 * w0 * drain, y, 360 * w0 * drain, 12)
+        ctx.fill()
+    ctx.set_source_rgba(INK[0], INK[1], INK[2], 0.05 + 0.02 * math.sin(t * 0.8))
+    ctx.rectangle(W - 110, 140, 3, H - 280)
+    ctx.fill()
+    ctx.set_source_rgba(AMBER[0], AMBER[1], AMBER[2], 0.06)
+    ctx.rectangle(0, H - 64, W, 1.5)
+    ctx.fill()
+    ctx.restore()
+
+
 # --- rendering ---------------------------------------------------------------
 _TIMELINE = None
 
@@ -833,6 +873,8 @@ def _render_frame(i):
         backdrop_rain(ctx, t)
     elif THEME == "ep013":
         backdrop_statements(ctx, t)
+    elif THEME == "ep014":
+        backdrop_orderbook(ctx, t)
     for start, end, fn, params in _TIMELINE:
         if start <= t < end:
             ctx.save()
