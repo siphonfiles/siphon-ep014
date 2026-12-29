@@ -339,281 +339,281 @@ A doua zi, a renunțat.
 Apoi ușa s-a închis.
 
 86
-00:04:32,548 --> 00:04:36,150
+00:04:32,548 --> 00:04:35,907
 Pe 11 noiembrie, FTX a intrat în faliment.
 
 87
-00:04:36,150 --> 00:04:38,170
+00:04:35,907 --> 00:04:37,792
 Bankman-Fried a demisionat.
 
 88
-00:04:38,530 --> 00:04:40,775
+00:04:38,152 --> 00:04:40,397
 Omul adus să facă ordine a fost John Ray,
 
 89
-00:04:40,775 --> 00:04:42,816
+00:04:40,397 --> 00:04:42,438
 care făcuse aceeași treabă la Enron.
 
 90
-00:04:42,816 --> 00:04:46,489
+00:04:42,438 --> 00:04:46,111
 A spus că nu văzuse niciodată un eșec atât de total al controalelor interne.
 
 91
-00:04:46,849 --> 00:04:50,132
+00:04:46,471 --> 00:04:49,754
 În decembrie, Bankman-Fried a fost arestat în Bahamas
 
 92
-00:04:50,132 --> 00:04:52,401
+00:04:49,754 --> 00:04:52,023
 și dus cu avionul la New York ca să fie judecat.
 
 93
-00:04:52,761 --> 00:04:57,197
+00:04:52,383 --> 00:04:56,818
 Un an mai târziu, un juriu din New York l-a condamnat pe Bankman-Fried pentru toate cele șapte capete de acuzare.
 
 94
-00:04:57,557 --> 00:04:59,675
+00:04:57,178 --> 00:04:59,296
 Judecătorul i-a dat 25 de ani.
 
 95
-00:04:59,675 --> 00:05:02,626
+00:04:59,296 --> 00:05:02,247
 Și i-a ordonat confiscarea a 11 miliarde de dolari.
 
 96
-00:05:05,126 --> 00:05:06,946
+00:05:04,747 --> 00:05:06,567
 Acum, a doua întrebare.
 
 97
-00:05:06,946 --> 00:05:11,395
+00:05:06,567 --> 00:05:11,017
 Dacă 8 miliarde de dolari dispăruseră, cum au primit clienții peste 100% înapoi?
 
 98
-00:05:11,755 --> 00:05:13,383
+00:05:11,377 --> 00:05:13,005
 Pentru că cea mai mare parte nu fusese arsă.
 
 99
-00:05:13,383 --> 00:05:14,764
+00:05:13,005 --> 00:05:14,386
 Fusese cheltuită pe lucruri.
 
 100
-00:05:14,764 --> 00:05:16,688
+00:05:14,386 --> 00:05:16,310
 Și multe dintre lucrurile acelea puteau fi vândute.
 
 101
-00:05:17,048 --> 00:05:20,500
+00:05:16,670 --> 00:05:20,121
 Echipa lui Ray a urmărit fiecare participație, fiecare token, fiecare proprietate
 
 102
-00:05:20,500 --> 00:05:23,184
+00:05:20,121 --> 00:05:22,806
 și pe oricine fusese plătit cu banii clienților.
 
 103
-00:05:23,544 --> 00:05:26,297
+00:05:23,166 --> 00:05:25,919
 Acțiunile Anthropic au fost cele mai cunoscute.
 
 104
-00:05:26,297 --> 00:05:27,870
+00:05:25,919 --> 00:05:27,492
 Cumpărate cu 500 de milioane de dolari.
 
 105
-00:05:27,870 --> 00:05:31,148
+00:05:27,492 --> 00:05:30,770
 Vândute în 2024 pentru circa 1,3 miliarde de dolari.
 
 106
-00:05:31,508 --> 00:05:35,646
+00:05:31,130 --> 00:05:35,268
 Dacă le-ar fi păstrat, azi ar valora de multe ori mai mult.
 
 107
-00:05:35,646 --> 00:05:37,278
+00:05:35,268 --> 00:05:36,900
 Dar un faliment plătește datorii.
 
 108
-00:05:37,278 --> 00:05:38,851
+00:05:36,900 --> 00:05:38,473
 Nu păstrează pariuri.
 
 109
-00:05:39,211 --> 00:05:41,966
+00:05:38,833 --> 00:05:41,588
 Acțiunile Robinhood au fost confiscate de Departamentul de Justiție.
 
 110
-00:05:42,326 --> 00:05:49,587
+00:05:41,948 --> 00:05:49,209
 În 2024, administratorul a spus că se așteaptă să aibă de împărțit între 14,5 și 16,3 miliarde de dolari.
 
 111
-00:05:49,587 --> 00:05:51,056
+00:05:49,209 --> 00:05:50,678
 Mai mult decât datora.
 
 112
-00:05:51,416 --> 00:05:55,303
+00:05:51,038 --> 00:05:54,925
 Cea mai mare parte a venit din vânzarea a ce cumpăraseră Alameda și FTX Ventures
 
 113
-00:05:55,303 --> 00:05:56,302
+00:05:54,925 --> 00:05:55,924
 și din procese.
 
 114
-00:05:56,662 --> 00:05:58,889
+00:05:56,284 --> 00:05:58,511
 Plățile au început în februarie 2025.
 
 115
-00:05:58,889 --> 00:06:02,556
+00:05:58,511 --> 00:06:02,178
 Apoi a venit runda mare din mai și încă trei după ea.
 
 116
-00:06:02,916 --> 00:06:07,790
+00:06:02,538 --> 00:06:07,412
 La sfârșitul lui 2026, cinci runde au plătit aproape 11 miliarde de dolari.
 
 117
-00:06:08,150 --> 00:06:13,230
+00:06:07,772 --> 00:06:12,851
 Pe hârtie, clienții bursei principale sunt acum la 105%.
 
 118
-00:06:13,230 --> 00:06:15,547
+00:06:12,851 --> 00:06:15,168
 Conturile mai mici, la 120%.
 
 119
-00:06:15,907 --> 00:06:16,986
+00:06:15,528 --> 00:06:16,608
 Dar există o problemă.
 
 120
-00:06:16,986 --> 00:06:19,037
+00:06:16,608 --> 00:06:18,659
 Clienții n-au fost plătiți înapoi în crypto.
 
 121
-00:06:19,037 --> 00:06:20,440
+00:06:18,659 --> 00:06:20,062
 Au fost plătiți în dolari.
 
 122
-00:06:20,800 --> 00:06:24,771
+00:06:20,422 --> 00:06:24,393
 Iar instanța a evaluat fiecare monedă la prețul din ziua falimentului FTX.
 
 123
-00:06:24,771 --> 00:06:27,078
+00:06:24,393 --> 00:06:26,700
 Era aproape de fundul pieței.
 
 124
-00:06:27,438 --> 00:06:31,858
+00:06:27,060 --> 00:06:31,479
 Un bitcoin a fost socotit 16.871 de dolari.
 
 125
-00:06:32,218 --> 00:06:36,879
+00:06:31,839 --> 00:06:36,500
 Deci un client care avea un bitcoin a primit înapoi circa 17.700 de dolari.
 
 126
-00:06:36,879 --> 00:06:39,905
+00:06:36,500 --> 00:06:39,526
 Sau circa 20.000 de dolari, la un cont mic.
 
 127
-00:06:40,265 --> 00:06:43,537
+00:06:39,886 --> 00:06:43,158
 În timp ce facem acest video, un bitcoin valorează în jur de 50.000 de dolari.
 
 128
-00:06:43,537 --> 00:06:44,742
+00:06:43,158 --> 00:06:44,364
 De peste două ori mai mult.
 
 129
-00:06:45,102 --> 00:06:46,749
+00:06:44,724 --> 00:06:46,371
 Pe hârtie scrie peste 100%.
 
 130
-00:06:46,749 --> 00:06:50,044
+00:06:46,371 --> 00:06:49,666
 Pentru cineva care avea bitcoin, e mai puțin de jumătate.
 
 131
-00:06:52,544 --> 00:06:56,297
+00:06:52,166 --> 00:06:55,919
 Bankman-Fried a susținut mereu că banii au fost destui tot timpul.
 
 132
-00:06:56,297 --> 00:06:58,335
+00:06:55,919 --> 00:06:57,957
 Că FTX avea lipsă de lichidități, nu era falit.
 
 133
-00:06:58,695 --> 00:07:01,293
+00:06:58,317 --> 00:07:00,914
 Plățile, spun avocații lui, o dovedesc.
 
 134
-00:07:01,653 --> 00:07:02,745
+00:07:01,274 --> 00:07:02,366
 Instanțele nu sunt de acord.
 
 135
-00:07:02,745 --> 00:07:08,370
+00:07:02,366 --> 00:07:07,992
 Curtea de apel a spus că clienții au fost fraudați în momentul în care banii le-au fost luați fără acordul lor.
 
 136
-00:07:08,370 --> 00:07:10,937
+00:07:07,992 --> 00:07:10,559
 Faptul că s-au întors mai târziu nu schimbă asta.
 
 137
-00:07:11,297 --> 00:07:13,924
+00:07:10,919 --> 00:07:13,546
 În iunie 2026, a menținut condamnarea.
 
 138
-00:07:13,924 --> 00:07:17,427
+00:07:13,546 --> 00:07:17,049
 Acum a cerut Curții Supreme să-i judece cazul.
 
 139
-00:07:17,787 --> 00:07:20,131
+00:07:17,409 --> 00:07:19,753
 A cerut și o grațiere prezidențială.
 
 140
-00:07:20,131 --> 00:07:22,902
+00:07:19,753 --> 00:07:22,524
 Casa Albă a spus că nu există planuri pentru așa ceva.
 
 141
-00:07:23,262 --> 00:07:27,904
+00:07:22,884 --> 00:07:27,526
 Judecătorii urmează să discute cazul, cu ușile închise, pe 8 ianuarie 2027.
 
 142
-00:07:28,264 --> 00:07:30,119
+00:07:27,886 --> 00:07:29,741
 Ceilalți și-au văzut în mare parte de viață.
 
 143
-00:07:30,119 --> 00:07:33,714
+00:07:29,741 --> 00:07:33,336
 Gary Wang și Nishad Singh au cooperat și au scăpat de închisoare.
 
 144
-00:07:34,074 --> 00:07:39,429
+00:07:33,696 --> 00:07:39,051
 Ryan Salame, care conducea afacerea FTX din Bahamas și n-a cooperat,
 
 145
-00:07:39,429 --> 00:07:40,456
+00:07:39,051 --> 00:07:40,078
 a primit 7,5 ani.
 
 146
-00:07:40,816 --> 00:07:46,084
+00:07:40,438 --> 00:07:45,706
 Caroline Ellison a stat circa 14 luni și a fost eliberată în ianuarie 2026.
 
 147
-00:07:46,444 --> 00:07:47,962
+00:07:46,066 --> 00:07:47,584
 Iar plățile nu s-au terminat.
 
 148
-00:07:47,962 --> 00:07:49,711
+00:07:47,584 --> 00:07:49,333
 Administratorul spune că vor mai urma.
 
 149
-00:07:53,611 --> 00:07:55,193
+00:07:53,233 --> 00:07:54,815
 Deci unde s-au dus cele 8 miliarde de dolari?
 
 150
-00:07:55,553 --> 00:07:58,518
+00:07:55,175 --> 00:07:58,140
 Într-o firmă de tranzacționare, o răscumpărare, un fond, niște acțiuni,
 
 151
-00:07:58,518 --> 00:08:02,241
+00:07:58,140 --> 00:08:01,863
 un penthouse și un teanc de împrumuturi pentru oamenii din vârf.
 
 152
-00:08:02,601 --> 00:08:04,141
+00:08:02,223 --> 00:08:03,763
 Mare parte au fost găsite și vândute.
 
 153
-00:08:04,141 --> 00:08:07,966
+00:08:03,763 --> 00:08:07,587
 Dar pentru clienți, s-au întors ca ceva mai mic decât ce pierduseră.
 
 154
-00:08:08,326 --> 00:08:09,458
+00:08:07,947 --> 00:08:09,080
 Acesta este Siphon Files.
 
 155
-00:08:09,458 --> 00:08:12,478
+00:08:09,080 --> 00:08:12,100
 Fiecare afirmație din video are sursa în descriere.
